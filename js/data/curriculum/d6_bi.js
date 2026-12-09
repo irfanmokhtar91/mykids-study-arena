@@ -378,6 +378,28 @@
           ]
         }
       ]
+    },
+    {
+      "id": "poetry",
+      "name": "Year 6 Poetry",
+      "textbookUnit": "Year 6 Poetry Anthology",
+      "skills": [
+        {
+          "id": "poetry_detail",
+          "name": "Find Details",
+          "tests": "Find actions and reasons explicitly stated in a poem."
+        },
+        {
+          "id": "poetry_meaning",
+          "name": "Understand Meaning",
+          "tests": "Identify the main idea, infer causes, and compare responses."
+        },
+        {
+          "id": "poetry_language",
+          "name": "Explain Repetition",
+          "tests": "Explain how repeated words affect tone and meaning."
+        }
+      ]
     }
   ]
 };

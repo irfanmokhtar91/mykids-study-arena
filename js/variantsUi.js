@@ -83,11 +83,16 @@
     const baseState = App.Variants.normalizeState(rawState);
     const freshSeed = buildFreshSeed(baseState.sessionCount);
 
+    const selected = new Set(tickedUnits);
+    const selectedPool = activePool.pool.filter((q) => selected.has(q.unit));
+    const count = selectedPool.some((q) => typeof q.generate === "function" || q.type === "generator")
+      ? App.Variants.SESSION_LENGTH
+      : Math.min(App.Variants.SESSION_LENGTH, selectedPool.length);
     const created = App.Variants.createSession({
       pool: activePool.pool,
       tickedUnits,
       state: baseState,
-      count: App.Variants.SESSION_LENGTH,
+      count,
       seed: freshSeed
     });
 
@@ -256,7 +261,7 @@
           <div class="vr-unit-list">${unitsHtml}</div>
           <p class="vr-reminder" id="vr-empty-msg" ${initialCount > 0 ? "hidden" : ""}>Sila tandakan sekurang-kurangnya 1 unit sebelum mula.</p>
           <div class="vr-start-wrap">
-            <button type="button" class="btn-tactile btn-true" id="vr-start-btn" ${initialCount === 0 ? "disabled" : ""}>▶ Mula Latihan Rawak (10 Soalan)</button>
+            <button type="button" class="btn-tactile btn-true" id="vr-start-btn" ${initialCount === 0 ? "disabled" : ""}>▶ Mula Latihan Rawak</button>
           </div>
         </div>
       </div>`;
@@ -358,6 +363,7 @@
       ? `<div class="diag-feedback ${fb.attempt.isCorrect ? "is-right" : "is-wrong"}">
           <strong>${fb.attempt.isCorrect ? "✅ Tepat! Bagus!" : `💡 Jawapan tepat: ${esc(LETTERS[q.correctIndex] || "")}`}</strong>
           ${q.explanation ? `<p>${esc(q.explanation)}</p>` : ""}
+          ${q.unit === "poetry" && q.ref ? `<p><small>${esc(q.ref)}</small></p>` : ""}
           ${!fb.attempt.isCorrect ? `<p class="vr-retry-note">Soalan lain bagi kemahiran ini akan diuji semula nanti.</p>` : ""}
           <button type="button" class="btn-tactile btn-true" id="vr-next-btn">${fb.completed ? "Lihat Keputusan →" : "Soalan Seterusnya →"}</button>
         </div>`

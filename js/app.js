@@ -953,7 +953,7 @@
                <span class="wf-icon" aria-hidden="true">🔀</span>
                <span class="wf-body">
                  <strong>Latihan Rawak</strong>
-                 <small>Pilih bab yang sudah dipelajari • 10 soalan baharu setiap sesi (${esc(variantSubjNames)})</small>
+                 <small>Pilih bab yang sudah dipelajari • Sehingga 10 soalan setiap sesi (${esc(variantSubjNames)})</small>
                </span>
                <span class="wf-go" aria-hidden="true">Mula →</span>
              </button>`

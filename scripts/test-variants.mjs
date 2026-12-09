@@ -1116,7 +1116,7 @@ test("14d. wrong answer on u7 generated question triggers same-skill retry with 
   assert.ok(rank(retry.q.diff) <= rank(missed.diff), `retry ${retry.q.diff} harder than ${missed.diff}`);
 });
 
-// 15. Real d6_bi (10 units, 30 skills, 300 MCQs) integration tests ------------
+// 15. Real d6_bi (10 Academy Stars units and the anthology) integration tests ------------
 function loadD6WithBi() {
   const win = { localStorage: makeLocalStorage() };
   const ctx = vm.createContext({ window: win, Date: FixedDate });
@@ -1143,11 +1143,11 @@ const D6_WITH_BI = loadD6WithBi();
 const BI_CURR = D6_WITH_BI.Curriculum.d6.bi;
 const BI_POOL = D6_WITH_BI.Pools.d6.bi;
 
-test("15a. real d6_bi (10 units, 30 skills, 300 items) auto-detects as 5th D6 pool", () => {
-  assert.equal(BI_CURR.units.length, 10);
+test("15a. real d6_bi (11 units, 33 skills, 311 items) auto-detects as 5th D6 pool", () => {
+  assert.equal(BI_CURR.units.length, 11);
   const totalSkills = BI_CURR.units.reduce((n, u) => n + u.skills.length, 0);
-  assert.equal(totalSkills, 30);
-  assert.ok(BI_POOL.length >= 240 && BI_POOL.length <= 300, `unexpected BI pool size ${BI_POOL.length}`);
+  assert.equal(totalSkills, 33);
+  assert.equal(BI_POOL.length, 311);
   const found = V.getAvailablePools(
     D6_WITH_BI.Pools,
     D6_WITH_BI.Curriculum,
@@ -1159,6 +1159,22 @@ test("15a. real d6_bi (10 units, 30 skills, 300 items) auto-detects as 5th D6 po
   assert.ok(bi);
   assert.equal(bi.isGenerator, false);
   assert.equal(bi.pool.length, BI_POOL.length);
+});
+
+test("15a2. Year 6 poetry draws a complete ten-item session and retains answer evidence", () => {
+  const expected = BI_POOL.filter((q) => q.unit === "poetry");
+  const run = playSession({ pool: BI_POOL, ticked: ["poetry"], count: 10, seed: "poetry" });
+  assert.equal(run.draws.length, 10);
+  assert.equal(run.session.completed, true);
+  assert.equal(expected.length, 11);
+  assert.equal(new Set(run.draws.map(({ q }) => q.id)).size, 10);
+  for (const { q, attempt } of run.draws) {
+    const original = expected.find((item) => item.id === q.id);
+    assert.equal(q.options[q.correctIndex], original.options[original.correctIndex]);
+    assert.equal(q.explanation, original.explanation);
+    assert.equal(q.ref, original.ref);
+    assert.equal(attempt.isCorrect, true);
+  }
 });
 
 test("15b. real d6_bi 10-question session across mixed units draws unique valid items", () => {

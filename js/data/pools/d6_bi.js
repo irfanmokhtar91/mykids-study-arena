@@ -4808,6 +4808,182 @@
     "correctIndex": 1,
     "explanation": "A 'statement' is an official account written down by a police officer, and 'solve' means to find the answer to a crime or mystery.",
     "ref": "Unit 10, p. 123; Glossary, p. 143"
+  },
+  {
+    "id": "d6_bi_poetry_01",
+    "unit": "poetry",
+    "skill": "poetry_detail",
+    "diff": "L",
+    "q": "Read \"Messing About\" in your poetry anthology (p. 27). Why does Kicking Kirsty say she is thirsty?",
+    "options": [
+      "She has been jumping.",
+      "She has been hiding.",
+      "She has been talking.",
+      "She has been eating."
+    ],
+    "correctIndex": 0,
+    "explanation": "Kirsty attributes her thirst to the jumping.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"Messing About\", p. 27 (PDF 35)"
+  },
+  {
+    "id": "d6_bi_poetry_02",
+    "unit": "poetry",
+    "skill": "poetry_meaning",
+    "diff": "M",
+    "q": "Read \"Toes\" in your poetry anthology (p. 30). What does the poem mainly show about toes?",
+    "options": [
+      "Toes make walking easier than running.",
+      "Toes help us do many different things.",
+      "Toes are mostly useful for games.",
+      "Toes are useful because they can be counted."
+    ],
+    "correctIndex": 1,
+    "explanation": "The speaker describes multiple ways to use toes.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"Toes\", p. 30 (PDF 38)"
+  },
+  {
+    "id": "d6_bi_poetry_03",
+    "unit": "poetry",
+    "skill": "poetry_meaning",
+    "diff": "M",
+    "q": "Read \"My Sister's Eating Porridge\" in your poetry anthology (p. 31). Why is the sister still hungry at the end?",
+    "options": [
+      "The porridge was too hot to eat.",
+      "She gave her porridge to someone else.",
+      "Most of the porridge fell on the floor.",
+      "Someone took her bowl away."
+    ],
+    "correctIndex": 2,
+    "explanation": "The closing stanza places most of the porridge on the floor and says the sister is hungry.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"My Sister's Eating Porridge\", p. 31 (PDF 39)"
+  },
+  {
+    "id": "d6_bi_poetry_04",
+    "unit": "poetry",
+    "skill": "poetry_language",
+    "diff": "M",
+    "q": "Read \"Don't\" in your poetry anthology (p. 34). What effect does the repeated word in the title have throughout the poem?",
+    "options": [
+      "It makes the rules sound like advice the speaker requested.",
+      "It turns the rules into a list of the speaker's favourite activities.",
+      "It shows which rule the speaker thinks matters most.",
+      "It makes the number of rules feel overwhelming."
+    ],
+    "correctIndex": 3,
+    "explanation": "A long series of prohibitions ends with the speaker asking what they are allowed to do.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"Don't\", p. 34 (PDF 42)"
+  },
+  {
+    "id": "d6_bi_poetry_05",
+    "unit": "poetry",
+    "skill": "poetry_detail",
+    "diff": "L",
+    "q": "Read \"A Garden\" in your poetry anthology (p. 36). What would the speaker do while waiting for insects to land?",
+    "options": [
+      "Stand in the middle of the garden.",
+      "Sit under the apple tree.",
+      "Chase a ball with the dog.",
+      "Play with the cat's string."
+    ],
+    "correctIndex": 0,
+    "explanation": "In the final stanza the speaker imagines standing in the garden for butterflies and ladybirds.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"A Garden\", p. 36 (PDF 44)"
+  },
+  {
+    "id": "d6_bi_poetry_06",
+    "unit": "poetry",
+    "skill": "poetry_meaning",
+    "diff": "M",
+    "q": "Read \"Tadpoles\" in your poetry anthology (p. 38). How do the tadpoles respond to the two invitations?",
+    "options": [
+      "They accept both invitations.",
+      "They refuse to go to school but welcome dinner.",
+      "They welcome school but refuse dinner.",
+      "They refuse both invitations."
+    ],
+    "correctIndex": 1,
+    "explanation": "The tadpoles refuse the water-rat's invitation to school and agree to their mother's call to dinner.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"Tadpoles\", p. 38 (PDF 46)"
+  },
+  {
+    "id": "d6_bi_poetry_07",
+    "unit": "poetry",
+    "skill": "poetry_detail",
+    "diff": "L",
+    "q": "Read \"Swinging\" in your poetry anthology (p. 39). What does the speaker imagine doing when older?",
+    "options": [
+      "Sitting still while someone else swings.",
+      "Giving the swing away.",
+      "Standing while swinging.",
+      "Cutting down the trees near the swing."
+    ],
+    "correctIndex": 2,
+    "explanation": "The speaker imagines standing on the swing when older.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"Swinging\", p. 39 (PDF 47)"
+  },
+  {
+    "id": "d6_bi_poetry_08",
+    "unit": "poetry",
+    "skill": "poetry_language",
+    "diff": "M",
+    "q": "Read \"Tadpoles\" in your poetry anthology (p. 38). What does the repetition in the tadpoles' replies help the reader hear?",
+    "options": [
+      "The same excitement in both replies.",
+      "A gradual change from excitement to disappointment.",
+      "The same reluctance in both replies.",
+      "A strong change from refusal to eagerness."
+    ],
+    "correctIndex": 3,
+    "explanation": "The first reply repeats a refusal and the final reply repeats an enthusiastic agreement.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"Tadpoles\", p. 38 (PDF 46)"
+  },
+  {
+    "id": "d6_bi_poetry_09",
+    "unit": "poetry",
+    "skill": "poetry_meaning",
+    "diff": "M",
+    "q": "Read \"The Sandwich\" in your poetry anthology (p. 29). What is the speaker's problem at the end?",
+    "options": [
+      "There is no bread left for the sandwich.",
+      "The sandwich is so large that the speaker cannot decide where to start.",
+      "The speaker cannot find anything to put inside the sandwich.",
+      "The speaker wants to make a cake instead."
+    ],
+    "correctIndex": 1,
+    "explanation": "The speaker has made such a large sandwich that they do not know where to start eating.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"The Sandwich\", p. 29 (PDF 37)"
+  },
+  {
+    "id": "d6_bi_poetry_10",
+    "unit": "poetry",
+    "skill": "poetry_detail",
+    "diff": "L",
+    "q": "Read \"Here is the Nose\" in your poetry anthology (p. 32). What leads the child to start looking for something to eat?",
+    "options": [
+      "Seeing a row of pans.",
+      "Hearing a noise in the kitchen.",
+      "Reaching for the pie.",
+      "Smelling something sweet."
+    ],
+    "correctIndex": 3,
+    "explanation": "The smell starts the search. The child spots the pans later.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"Here is the Nose\", p. 32 (PDF 40)"
+  },
+  {
+    "id": "d6_bi_poetry_11",
+    "unit": "poetry",
+    "skill": "poetry_language",
+    "diff": "M",
+    "q": "Read \"The Mud-pie Makers Rhyme\" in your poetry anthology (p. 35). What do the playful words that describe the mud add to the poem?",
+    "options": [
+      "They help the reader imagine how mud feels and make playing with it sound fun.",
+      "They explain how to bake mud-pies in the kitchen.",
+      "They warn the reader that mud is dangerous to touch.",
+      "They make the mud sound dry and hard."
+    ],
+    "correctIndex": 0,
+    "explanation": "The descriptions suggest the texture of wet mud and make shaping it sound enjoyable.",
+    "ref": "Anthology of Poems for Year 4, 5 and 6, \"The Mud-pie Makers Rhyme\", p. 35 (PDF 43)"
   }
 ];
 
