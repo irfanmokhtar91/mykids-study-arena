@@ -1,13 +1,15 @@
 # Audit: Tingkatan 2 chapter list vs official DSKP KSSM
 
-Scope: app section `## t2` of `scratchpad\app_chapters.md`. KP2027 ignored (Tingkatan 2 in 2027 still on KSSM DSKP).
+Original chapter-list audit scope: app section `## t2` of `scratchpad\app_chapters.md`. KP2027 ignored (Tingkatan 2 in 2027 still on KSSM DSKP).
 Downloads and extracted text: `scratchpad\dskp_t2\pdfs\` and `scratchpad\extract\`.
+
+The BM and BI sections were revisited on 28/Nov/2026 against the material shipped in `ecb75dd`. The other subjects retain their original chapter-list scope.
 
 ## Source reliability (read first)
 
-- **No official BPK PDF was obtained.** `bpk.moe.gov.my` DSKP Tingkatan 2 pages returned HTTP 404 and `ppdkmy.moe.gov.my` did not resolve from this machine.
+- **The original audit could not retrieve the PDFs directly from BPK.** `bpk.moe.gov.my` DSKP Tingkatan 2 pages returned HTTP 404 and `ppdkmy.moe.gov.my` did not resolve from this machine.
 - The PDFs used are third-party mirrors. Matematik, Geografi and Bahasa Inggeris are BPK-issued DSKP text (BPK cover, "April 2016" / 2017 issue) on asiemodel.net. Their content is read directly from the PDF text.
-- Sains and Bahasa Melayu are **2020 Dokumen Penjajaran (realignment) documents** on sumberpendidikan.com. They list DSKP Bidang/Tajuk, but they are not the full DSKP.
+- The original Sains and BM checks used 2020 Dokumen Penjajaran (realignment) documents. The BM follow-up also obtained the full BPK DSKP from a third-party mirror.
 - Sejarah is a **partial** IPIM mapping document (Tema Warisan Negara only).
 - Pendidikan Islam and RBT: no readable PDF was obtained. Only anyflip flipbooks (HTML) and commercial/textbook pages were found. **Not verified.**
 
@@ -61,32 +63,9 @@ Confidence: high (text read from BPK DSKP PDF, numbering and order match).
 
 ## 2. Bahasa Inggeris
 
-(a) Official structure (DSKP KSSM Bahasa Inggeris Tingkatan 2, BPK, 2017):
-Source: https://asiemodel.net/wp-content/uploads/2022/08/51-DSKP-KSSM-Tingkatan-2-Bahasa-Inggeris-CEFR-v2.pdf
+The BPK Form 2 DSKP organises learning around listening, speaking, reading, writing and Literature in Action. Its syllabus includes **both** the Pulse 2 Units 6-9 scope and sequence (printed pp. 50-55) and additional language-awareness content (p. 56). The earlier audit treated the latter as the entire grammar syllabus. The four themes provide contexts for language use. They need not appear as chapter titles. [BPK DSKP, mirrored PDF](https://cdn1.get-qr.com/files/65fe5be8f9ec351ce9a07a9b/1711168776323-701c31a907e4227a8e5b2c2300a46171.pdf)
 
-The DSKP is **not organised into chapters**. It is organised by language skill and a grammar syllabus:
-- 1.0 Listening, 2.0 Speaking, 3.0 Reading, 4.0 Writing, 5.0 Literature in Action (content and learning standards).
-- Syllabus: four themes (People and Culture; Health and Environment; Science and Technology; Consumerism and Financial Awareness).
-- Grammar (Language Awareness) list, 11 items: (1) present simple and continuous review, (2) quantifiers (all, both, any, a few, a lot of, too much/many), (3) past simple and continuous review, (4) question forms and indirect questions, (5) adjectives ending -ed/-ing, (6) comparatives and superlatives, (7) countable and uncountable nouns, (8) modals of rules and obligation (must, mustn't, have to, don't have to, had to, didn't have to), (9) question tags, (10) passive (present and past simple), (11) infinitive of purpose.
-- The DSKP text contains **no** mention of conditionals, reported/indirect speech (except question forms), phrasal verbs, or error-identification as named items.
-
-(b) Mapping
-
-| App chapter | Verdict |
-|---|---|
-| Grammar: Tenses, Modals & Conditionals | PROBLEM: tenses and modals are in the syllabus (items 1, 3, 8); "conditionals" is NOT IN SYLLABUS |
-| Reported Speech & Passive Voice | PROBLEM: passive (item 10) is in the syllabus; "reported speech" is NOT IN SYLLABUS |
-| Vocabulary & Phrasal Verbs | PROBLEM: vocabulary is linked to the four themes; "phrasal verbs" is NOT IN SYLLABUS |
-| Error Identification & Text Completion | NOT IN SYLLABUS as a named item (closest: Reading and Writing skill standards, not verifiable as a chapter) |
-
-Result: 0 clean OK, 4 problem (partial matches). Structural mismatch: the app uses grammar-topic chapters, the DSKP uses skill strands.
-
-(c) Official content MISSING from app:
-- Four themes (People and Culture; Health and Environment; Science and Technology; Consumerism and Financial Awareness)
-- Grammar items: quantifiers; question forms and indirect questions; -ed/-ing adjectives; comparatives and superlatives; countable/uncountable nouns; question tags; infinitive of purpose
-- Strands: 1.0 Listening, 2.0 Speaking, 3.0 Writing, 5.0 Literature in Action
-
-Confidence: high on the text found; medium that the DSKP has no other grammar list (I read the whole syllabus section).
+The distinction matters for assessment. Reading a familiar multiword expression in context, understanding a conditional sentence and forming an indirect question each require different knowledge from memorising phrasal-verb definitions, naming conditional types or applying reported-speech backshift. Error correction and completion are exercise formats. The Wave 3 banks also include reading and writing, which the original chapter-list comparison missed. See the [BI item and source review](t2-bi-review.md) for the assessed targets, evidence and coverage limits.
 
 ---
 
@@ -191,32 +170,9 @@ Result: 5 OK, 0 problem.
 
 ## 6. Bahasa Melayu
 
-(a) Official (partial): Dokumen Penjajaran Kurikulum BM Tingkatan 2 KSSM, 2020 (realignment, not the full DSKP):
-Source: https://sumberpendidikan.com/wp-content/uploads/2017/07/1_KSSM_DPK_BAHASA-MELAYU-TING-2_com.pdf
+The follow-up located the full BPK Tingkatan 2 DSKP. The original audit used a 2020 realignment document with incomplete text extraction. In the full document, SP 3.5.1 explicitly supports summarising, SP 3.4 covers essay writing and SP 1.2.2 includes compound sentences in spoken use. These findings resolve the earlier uncertainty about those topics. [BPK DSKP, mirrored PDF](https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSM-BAHASA-MELAYU-TINGKATAN-2.pdf)
 
-Strands read from the PDF:
-- 1.0 Kemahiran Mendengar dan Bertutur (1.1 ...; 1.8 Mengulas sesuatu)
-- 2.0 Kemahiran Membaca
-- 3.0 Kemahiran Menulis
-- 4.0 Aspek Seni Bahasa: 4.1 memahami dan mengapresiasi karya sastera (prosa, puisi); 4.2 bandingan semacam, peribahasa, kata-kata hikmat, kiasan, bahasa berirama; 4.3 menghasilkan karya fiksyen dan puisi; 4.4 mempersembahkan prosa, puisi dan karya kreatif (pantun)
-- 5.0 Aspek Tatabahasa: 5.1 memahami dan menggunakan golongan kata (kata ganti nama, akronim ...)
-Sub-items 5.2 onward were not legible in the extraction.
-
-(b) Mapping
-
-| App chapter | Verdict |
-|---|---|
-| Morfologi & Kesalahan Kata | UNVERIFIED (closest is 5.0 Tatabahasa; no explicit "morfologi" heading found) |
-| Sintaksis & Ayat Majmuk | UNVERIFIED (5.2+ not legible) |
-| Peribahasa & Ungkapan Menarik | OK (4.2) |
-| KOMSAS (Prosa, Puisi & Nilai Murni) | OK-ish (4.1 karya sastera; KOMSAS set-text not named in the DPK) |
-| Pemahaman & Rumusan | OK-ish (2.0 Membaca; "rumusan" not named) |
-
-Result: 3 OK-ish, 2 unverified, 0 clearly wrong.
-
-(c) MISSING from app (candidates from strands): Mendengar dan Bertutur (1.0); Menulis / karangan (3.0); Karya kreatif fiksyen dan puisi (4.3); Persembahan / pantun (4.4).
-
-Confidence: low-medium. The full official BM DSKP was not read.
+The five app units group selected skills. A broad strand heading alone does not establish every grammar classification, proverb or literary text as prescribed. See the [BM item and source review](t2-bm-review.md) for the specific learning standards, assessed material and limits.
 
 ---
 
@@ -255,18 +211,18 @@ The user states KPM lists Asas Sains Komputer for Tingkatan 1 to 3. I did not ve
 | Subject | OK | Problem | Unverified / partial | Missing candidates |
 |---|---|---|---|---|
 | Matematik | 13 | 0 | 0 | none |
-| Bahasa Inggeris | 0 | 4 (partial) | 0 | themes, 7+ grammar items, skill strands |
+| Bahasa Inggeris | See Wave 3 review | Earlier chapter count superseded | Partial skill coverage | Listening, speaking and Literature in Action |
 | Sains | 9 | 0 | 3 (Bidang 1.0–3.0) | none confirmed |
 | Sejarah | 3 | 2 | Tajuk list beyond Tajuk 6 | Pahang/Perak/Terengganu/Selangor (Bab 7) |
 | Geografi | 5 | 0 | 0 | Panduan Kerja Lapangan |
-| Bahasa Melayu | 3 (OK-ish) | 0 | 2 | Mendengar/Bertutur, Menulis, karya kreatif, persembahan |
+| Bahasa Melayu | See Wave 3 review | Earlier chapter count superseded | Partial skill coverage | Oral work, creative production and performance |
 | Pendidikan Islam | 0 | 0 | 4 | unknown |
 | RBT | 0 | 0 | 3 | unknown |
 
 ## Unverified / could not verify
 
 - Official BPK PDFs were not reachable (bpk.moe.gov.my 404; ppdkmy.moe.gov.my did not resolve). All "official" text is from third-party mirrors.
-- Sains and BM sources are 2020 realignment documents, not the full DSKP.
+- The Sains source is a 2020 realignment document. The BM follow-up used the full mirrored DSKP.
 - Sejarah: only Tema Warisan Negara (Tajuk 5 and 6) was read.
 - Pendidikan Islam and RBT: no PDF read at all.
 - Asas Sains Komputer: not verified.

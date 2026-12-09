@@ -295,25 +295,25 @@
       bi: {
         vocab_phrasal: buildFromTuples(
           [
-            ["take off", "Remove clothing, OR leave the ground (plane)", "Planes 'take off' from runways."],
-            ["turn down", "Reject an offer/request, OR lower volume", "She had to 'turn down' the invitation politely."],
+            ["take off", "Leave the ground", "Planes 'take off' from runways."],
+            ["turn down", "Reject an invitation or offer", "She had to 'turn down' the invitation politely."],
             ["carry on", "Continue doing something", "Despite the rain, they decided to 'carry on' hiking."],
             ["get over", "Recover from an illness or disappointment", "It took a week to 'get over' the flu."],
-            ["bring up", "Raise a child, OR mention a topic", "Please don't 'bring up' that embarrassing story."],
+            ["bring up", "Mention a topic", "Please don't 'bring up' that embarrassing story."],
             ["find out", "Discover a piece of information", "We need to 'find out' when the exam starts."],
             ["come across", "Find something or meet someone by chance", "I 'came across' an old photo in the attic."],
-            ["make up", "Invent a story/excuse, OR reconcile after an argument", "Did you 'make up' that excuse?"],
-            ["set up", "Arrange or establish a business, club, or tent", "The scouts 'set up' their tents before sunset."],
-            ["give away", "Donate items for free, OR reveal a secret", "He decided to 'give away' his old storybooks."],
-            ["pick up", "Collect someone/something, OR learn quickly", "Can you 'pick up' the parcel on your way home?"],
+            ["make up", "Invent a story or excuse", "Did you 'make up' that excuse?"],
+            ["set up", "Put up a tent", "The scouts 'set up' their tents before sunset."],
+            ["give away", "Donate items for free", "He decided to 'give away' his old storybooks."],
+            ["pick up", "Collect something", "Can you 'pick up' the parcel on your way home?"],
             ["hold on", "Wait for a short moment", "'Hold on' a second while I check my bag."],
-            ["work out", "Exercise at a gym, OR find a solution", "I hope both teams can 'work out' the problem."],
+            ["work out", "Find a solution", "I hope both teams can 'work out' the problem."],
             ["cut down on", "Reduce consumption of something", "Doctors advise us to 'cut down on' sugary drinks."],
             ["keep up with", "Stay at the same speed or level as others", "Walk slower; I can't 'keep up with' you."]
           ],
-          (r) => `What does the phrasal verb "${r[0]}" mean?`,
+          (r) => `${r[2]} What does "${r[0]}" mean here?`,
           (r) => r[1],
-          (r) => r[2]
+          (r) => `In this sentence, "${r[0]}" means ${r[1].toLowerCase()}.`
         )
       },
       sejarah: {

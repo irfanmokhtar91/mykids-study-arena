@@ -43,10 +43,10 @@
         },
         {
           "id": "sintaksis_s2",
-          "name": "Ayat majmuk",
-          "tests": "Hubungkan klausa dengan kata hubung yang tepat.",
+          "name": "Jenis ayat",
+          "tests": "Kenal pasti dan gunakan jenis ayat mengikut konteks.",
           "commonMistakes": [
-            "Menggunakan penanda sebab untuk pertentangan."
+            "Mengelirukan ayat tanya, perintah, seruan dan penyata."
           ]
         }
       ]
@@ -81,10 +81,10 @@
       "skills": [
         {
           "id": "komsas_s1",
-          "name": "Gaya bahasa",
-          "tests": "Kenal pasti teknik bahasa dalam petikan.",
+          "name": "Tema dan pengajaran",
+          "tests": "Tafsir tema dan pengajaran dalam karya.",
           "commonMistakes": [
-            "Mengelirukan simile dengan personifikasi."
+            "Membuat tafsiran tanpa merujuk petikan."
           ]
         },
         {

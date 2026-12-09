@@ -74,15 +74,15 @@
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s1",
       "diff": "M",
-      "q": "By the time we reached the station, the train ___.",
+      "q": "We ___ the museum last Saturday.",
       "options": [
-        "had left",
-        "leaves",
-        "has left",
-        "was leaving"
+        "visited",
+        "visit",
+        "visits",
+        "have visit"
       ],
       "correctIndex": 0,
-      "explanation": "The Past Perfect ('had left') makes clear which of the two past events happened first."
+      "explanation": "Last Saturday indicates a completed past action."
     },
     {
       "unit": "grammar_tenses",
@@ -102,43 +102,43 @@
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s1",
       "diff": "M",
-      "q": "This time next week, we ___ at the school camp in Cameron Highlands.",
+      "q": "They ___ a new club next month.",
       "options": [
-        "have stayed",
-        "stay",
-        "will be staying",
-        "stayed"
-      ],
-      "correctIndex": 2,
-      "explanation": "The Future Continuous ('will be staying') describes an action that will be in progress at a stated future time."
-    },
-    {
-      "unit": "grammar_tenses",
-      "skill": "grammar_tenses_s1",
-      "diff": "H",
-      "q": "Hardly ___ the hall when the lights went out.",
-      "options": [
-        "had we entered",
-        "we had entered",
-        "did we enter",
-        "we have entered"
+        "are going to start",
+        "started",
+        "starts",
+        "starting"
       ],
       "correctIndex": 0,
-      "explanation": "After the negative adverbial 'Hardly' at the start of a sentence, the auxiliary moves before the subject: 'had we entered'."
+      "explanation": "Going to expresses a future plan."
     },
     {
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s1",
       "diff": "H",
-      "q": "The rain ___ for two hours before the match was called off.",
+      "q": "I ___ my homework already.",
       "options": [
-        "fell",
-        "had been falling",
-        "has fallen",
-        "falls"
+        "have finished",
+        "finish",
+        "finishes",
+        "am finish"
       ],
-      "correctIndex": 1,
-      "explanation": "The Past Perfect Continuous ('had been falling') stresses how long an action had been going on up to a later past moment."
+      "correctIndex": 0,
+      "explanation": "Present perfect describes a completed action without a specified past time."
+    },
+    {
+      "unit": "grammar_tenses",
+      "skill": "grammar_tenses_s1",
+      "diff": "H",
+      "q": "The children ___ football when it began to rain.",
+      "options": [
+        "were playing",
+        "are playing",
+        "play",
+        "have playing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Past continuous describes an action in progress when another happened."
     },
     {
       "unit": "grammar_tenses",
@@ -172,15 +172,15 @@
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s2",
       "diff": "L",
-      "q": "If it rains tomorrow, the futsal match ___ cancelled.",
+      "q": "The recipe needs only two eggs. How ___ eggs should we buy?",
       "options": [
-        "will be",
-        "would be",
-        "is",
-        "was"
+        "many",
+        "much",
+        "long",
+        "often"
       ],
       "correctIndex": 0,
-      "explanation": "The first conditional uses the Present Simple in the if-clause and 'will' in the main clause."
+      "explanation": "Eggs are countable. Use how many to ask for their number."
     },
     {
       "unit": "grammar_tenses",
@@ -214,15 +214,15 @@
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s2",
       "diff": "M",
-      "q": "You ___ have told me earlier; I would have helped you.",
+      "q": "Yesterday, pupils ___ bring a hat for the outdoor trip.",
       "options": [
-        "should",
-        "can",
-        "would",
-        "might"
+        "had to",
+        "must",
+        "have to",
+        "has to"
       ],
       "correctIndex": 0,
-      "explanation": "'Should have' plus a past participle expresses criticism or regret about something that was not done."
+      "explanation": "Had to expresses past obligation."
     },
     {
       "unit": "grammar_tenses",
@@ -242,183 +242,183 @@
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s2",
       "diff": "M",
-      "q": "The lights are on, so someone ___ be at home.",
+      "q": "You ___ bring food tomorrow; lunch is provided.",
       "options": [
-        "might",
-        "can",
-        "must",
-        "would"
+        "do not have to",
+        "must not",
+        "had to",
+        "has to"
       ],
-      "correctIndex": 2,
-      "explanation": "'Must' shows a strong logical deduction drawn from evidence."
+      "correctIndex": 0,
+      "explanation": "Do not have to means there is no obligation."
     },
     {
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s2",
       "diff": "H",
-      "q": "___ you have any questions, please see me after class.",
+      "q": "There are ___ apples in the basket.",
       "options": [
-        "Should",
-        "Would",
-        "Must",
-        "Could"
+        "a few",
+        "much",
+        "too much",
+        "a little"
       ],
       "correctIndex": 0,
-      "explanation": "'Should you have any questions' is a formal conditional that uses inversion instead of 'If you have'."
+      "explanation": "A few is used with plural countable nouns."
     },
     {
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s2",
       "diff": "H",
-      "q": "Had I known about the closure, I ___ the trip.",
+      "q": "Both teams brought ___ equipment. Now the small storeroom is too full to close.",
       "options": [
-        "would postpone",
-        "would have postponed",
-        "had postponed",
-        "will postpone"
-      ],
-      "correctIndex": 1,
-      "explanation": "The inverted third conditional ('Had I known ... I would have postponed') describes an unreal past situation."
-    },
-    {
-      "unit": "reported_passive",
-      "skill": "reported_passive_s1",
-      "diff": "L",
-      "q": "\"I am tired,\" said Aiman. Aiman said that he ___ tired.",
-      "options": [
-        "is",
-        "was",
-        "were",
-        "has been"
-      ],
-      "correctIndex": 1,
-      "explanation": "When the reporting verb is in the past ('said'), the present simple 'am' shifts back to the past simple 'was'."
-    },
-    {
-      "unit": "reported_passive",
-      "skill": "reported_passive_s1",
-      "diff": "L",
-      "q": "\"We will arrive at noon,\" the boys told the teacher. The boys told the teacher that they ___ at noon.",
-      "options": [
-        "arrived",
-        "have arrived",
-        "will arrive",
-        "would arrive"
-      ],
-      "correctIndex": 3,
-      "explanation": "'Will' shifts back to 'would' in reported speech, and the pronoun 'we' changes to 'they'."
-    },
-    {
-      "unit": "reported_passive",
-      "skill": "reported_passive_s1",
-      "diff": "L",
-      "q": "\"Can you close the window?\" Mei Ling asked. Mei Ling asked me ___ I could close the window.",
-      "options": [
-        "if",
-        "what",
-        "whether or not",
-        "that"
+        "too much",
+        "a few",
+        "too many",
+        "both"
       ],
       "correctIndex": 0,
-      "explanation": "Yes/no questions in reported speech are joined with 'if' or 'whether', not 'that'."
+      "explanation": "Equipment is uncountable. Too much describes an amount greater than the room can hold."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s1",
       "diff": "L",
-      "q": "\"I have finished my project,\" said Farid. Farid said that he ___ his project.",
+      "q": "Ask politely: \"Where is the library?\" Could you tell me ___?",
       "options": [
-        "was finishing",
-        "has finished",
-        "had finished",
-        "finishes"
-      ],
-      "correctIndex": 2,
-      "explanation": "The present perfect 'have finished' shifts back to the past perfect 'had finished'."
-    },
-    {
-      "unit": "reported_passive",
-      "skill": "reported_passive_s1",
-      "diff": "L",
-      "q": "\"Where do you live?\" the clerk asked. The clerk asked where I ___.",
-      "options": [
-        "live",
-        "lived",
-        "am living",
-        "will live"
-      ],
-      "correctIndex": 1,
-      "explanation": "In reported questions, the word order becomes statement order and the tense shifts back: 'lived'."
-    },
-    {
-      "unit": "reported_passive",
-      "skill": "reported_passive_s1",
-      "diff": "M",
-      "q": "\"I will meet you here tomorrow,\" she said. She said she would meet me ___ the next day.",
-      "options": [
-        "there",
-        "this",
-        "these",
-        "here"
+        "where the library is",
+        "where is the library",
+        "where the library are",
+        "where the library be"
       ],
       "correctIndex": 0,
-      "explanation": "Place references shift too: 'here' becomes 'there' and 'tomorrow' becomes 'the next day' after a past reporting verb."
+      "explanation": "An indirect question uses statement word order."
+    },
+    {
+      "unit": "reported_passive",
+      "skill": "reported_passive_s1",
+      "diff": "L",
+      "q": "Ask politely: \"What time does the bus leave?\" Do you know ___?",
+      "options": [
+        "what time the bus leaves",
+        "what time does the bus leave",
+        "what time the bus leave",
+        "what time the bus is leave"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use statement word order in an indirect question."
+    },
+    {
+      "unit": "reported_passive",
+      "skill": "reported_passive_s1",
+      "diff": "L",
+      "q": "Ask politely: \"Is the shop open?\" Can you tell me ___?",
+      "options": [
+        "whether the shop is open",
+        "whether is the shop open",
+        "whether the shop are open",
+        "whether the shop be open"
+      ],
+      "correctIndex": 0,
+      "explanation": "Whether introduces an indirect question."
+    },
+    {
+      "unit": "reported_passive",
+      "skill": "reported_passive_s1",
+      "diff": "L",
+      "q": "Ask politely: \"Where does Aina keep her books?\" Do you know ___?",
+      "options": [
+        "where Aina keeps her books",
+        "where does Aina keep her books",
+        "where Aina keep her books",
+        "where Aina keeping her books"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use statement word order in an indirect question."
+    },
+    {
+      "unit": "reported_passive",
+      "skill": "reported_passive_s1",
+      "diff": "L",
+      "q": "Ask politely: \"When does the museum open?\" Could you tell me ___?",
+      "options": [
+        "when the museum opens",
+        "when does the museum open",
+        "when the museum open",
+        "when the museum opening"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use statement word order in an indirect question."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s1",
       "diff": "M",
-      "q": "\"Please sit down,\" the nurse told the visitors. The nurse ___ the visitors to sit down.",
+      "q": "Ask politely: \"Why are the children excited?\" Do you know ___?",
       "options": [
-        "said",
-        "told that",
-        "said me",
-        "asked"
+        "why the children are excited",
+        "why are the children excited",
+        "why the children is excited",
+        "why the children be excited"
       ],
-      "correctIndex": 3,
-      "explanation": "Requests are reported with 'ask/tell + object + to-infinitive'; 'said' cannot take an object in this way."
+      "correctIndex": 0,
+      "explanation": "Children is plural, so use are."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s1",
       "diff": "M",
-      "q": "\"Do not run in the corridor,\" said the prefect. The prefect told us ___ in the corridor.",
+      "q": "Ask politely: \"How much does this bag cost?\" Could you tell me ___?",
       "options": [
-        "not running",
-        "do not run",
-        "not to run",
-        "to not running"
+        "how much this bag costs",
+        "how much does this bag cost",
+        "how much this bag cost",
+        "how much this bag costing"
       ],
-      "correctIndex": 2,
-      "explanation": "Negative commands in reported speech use 'not to' plus the base verb."
+      "correctIndex": 0,
+      "explanation": "Use statement word order in an indirect question."
+    },
+    {
+      "unit": "reported_passive",
+      "skill": "reported_passive_s1",
+      "diff": "M",
+      "q": "Ask politely: \"Is the teacher coming today?\" Do you know ___?",
+      "options": [
+        "if the teacher is coming today",
+        "if is the teacher coming today",
+        "if the teacher are coming today",
+        "if the teacher coming today"
+      ],
+      "correctIndex": 0,
+      "explanation": "If introduces an indirect question."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s1",
       "diff": "H",
-      "q": "\"If I had known, I would have come earlier,\" he said. He said that if he had known, he ___ earlier.",
+      "q": "Ask politely: \"Where did the pupils go yesterday?\" Can you tell me ___?",
       "options": [
-        "would have come",
-        "had come",
-        "will come",
-        "would come"
+        "where the pupils went yesterday",
+        "where did the pupils go yesterday",
+        "where the pupils go yesterday",
+        "where the pupils going yesterday"
       ],
       "correctIndex": 0,
-      "explanation": "When the original sentence is already in the past perfect, no further backshift occurs, so 'would have come' stays."
+      "explanation": "Use past simple statement order."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s1",
       "diff": "H",
-      "q": "\"Why did you leave the gate open?\" the warden asked Kamil. The warden asked Kamil why he ___ the gate open.",
+      "q": "Ask politely: \"What time did the class end yesterday?\" Do you know ___?",
       "options": [
-        "did leave",
-        "had left",
-        "leaves",
-        "has left"
+        "what time the class ended yesterday",
+        "what time did the class end yesterday",
+        "what time the class end yesterday",
+        "what time the class ending yesterday"
       ],
-      "correctIndex": 1,
-      "explanation": "In reported 'why' questions the auxiliary 'did' disappears and the past simple shifts to the past perfect: 'why he had left'."
+      "correctIndex": 0,
+      "explanation": "Use past simple statement order."
     },
     {
       "unit": "reported_passive",
@@ -452,15 +452,15 @@
       "unit": "reported_passive",
       "skill": "reported_passive_s2",
       "diff": "L",
-      "q": "The results ___ announced tomorrow morning.",
+      "q": "The library ___ opened at eight every morning.",
       "options": [
-        "will be",
+        "is",
         "are",
-        "be",
-        "will"
+        "do",
+        "were"
       ],
       "correctIndex": 0,
-      "explanation": "The future passive is 'will be' plus the past participle."
+      "explanation": "Use is with a singular subject in the present simple passive."
     },
     {
       "unit": "reported_passive",
@@ -494,77 +494,77 @@
       "unit": "reported_passive",
       "skill": "reported_passive_s2",
       "diff": "M",
-      "q": "The old school hall ___ repainted at the moment.",
+      "q": "The school hall ___ painted last year.",
       "options": [
-        "is being",
+        "was",
         "is",
-        "has been",
-        "was being"
+        "are",
+        "were"
       ],
       "correctIndex": 0,
-      "explanation": "The present continuous passive is 'is being' plus the past participle for an action in progress now."
+      "explanation": "Use was with a singular subject in the past simple passive."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s2",
       "diff": "M",
-      "q": "All the forms ___ before the deadline.",
+      "q": "The forms ___ checked every morning.",
       "options": [
-        "must submitting",
-        "must been submitted",
-        "must submit",
-        "must be submitted"
+        "are",
+        "is",
+        "was",
+        "be"
       ],
-      "correctIndex": 3,
-      "explanation": "After a modal, the passive is 'be' plus the past participle: 'must be submitted'."
+      "correctIndex": 0,
+      "explanation": "Use are with a plural subject in the present simple passive."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s2",
       "diff": "M",
-      "q": "Nobody told me about the change, so I ___.",
+      "q": "The windows ___ cleaned yesterday.",
       "options": [
-        "was not informing",
-        "not informed",
-        "was not informed",
-        "did not inform"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Inform' needs an object, so with no agent the passive 'I was not informed' is required."
-    },
-    {
-      "unit": "reported_passive",
-      "skill": "reported_passive_s2",
-      "diff": "H",
-      "q": "The report ___ by the time the principal arrived.",
-      "options": [
-        "had been completed",
-        "has completed",
-        "was completing",
-        "had completed"
+        "were",
+        "was",
+        "are",
+        "is"
       ],
       "correctIndex": 0,
-      "explanation": "The past perfect passive is 'had been' plus the past participle for an action finished before another past event."
+      "explanation": "Use were with a plural subject in the past simple passive."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s2",
       "diff": "H",
-      "q": "The parcel ___ delivered yesterday, but nobody was at home to receive it.",
+      "q": "The report ___ written by the teacher last week.",
       "options": [
-        "should been",
-        "should have been",
-        "should be",
-        "should have"
+        "was",
+        "were",
+        "is",
+        "are"
       ],
-      "correctIndex": 1,
-      "explanation": "A modal perfect passive is 'should have been' plus a past participle: 'should have been delivered'."
+      "correctIndex": 0,
+      "explanation": "Use was with a singular subject in the past simple passive."
+    },
+    {
+      "unit": "reported_passive",
+      "skill": "reported_passive_s2",
+      "diff": "H",
+      "q": "The parcels ___ delivered yesterday.",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "is"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use were with a plural subject in the past simple passive."
     },
     {
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s1",
       "diff": "L",
-      "q": "The hikers were told to ___ the path because heavy rain had made it slippery.",
+      "q": "The slippery path was closed after heavy rain. The ranger told hikers to ___ it and take another route.",
       "options": [
         "follow",
         "avoid",
@@ -572,7 +572,7 @@
         "design"
       ],
       "correctIndex": 1,
-      "explanation": "The reason given (a slippery path) calls for the meaning 'keep away from', so 'avoid' fits the context."
+      "explanation": "The path was closed and the ranger directed hikers elsewhere. 'Avoid' means to keep away from the path."
     },
     {
       "unit": "vocab_phrasal",
@@ -606,7 +606,7 @@
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s1",
       "diff": "L",
-      "q": "The soup was so ___ that I had to wait ten minutes before eating it.",
+      "q": "I waited ten minutes for the soup to cool down. It was too ___ to eat straight away.",
       "options": [
         "salty",
         "spicy",
@@ -648,7 +648,7 @@
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s1",
       "diff": "M",
-      "q": "Although the two brothers looked alike, their personalities were ___ different.",
+      "q": "The twins looked alike, but their personalities were opposites in every way. They were ___ different.",
       "options": [
         "rarely",
         "slightly",
@@ -656,7 +656,7 @@
         "completely"
       ],
       "correctIndex": 3,
-      "explanation": "'Although ... alike' sets up a contrast, so the personalities should be 'completely' different."
+      "explanation": "'Opposites in every way' indicates a complete difference, rather than a slight one."
     },
     {
       "unit": "vocab_phrasal",
@@ -704,281 +704,281 @@
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "L",
-      "q": "Could you ___ the lights when you leave the room?",
+      "q": "Aina saves her pocket money so she can ___ a book next month.",
       "options": [
-        "turn over",
-        "turn off",
-        "turn up",
-        "turn down"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Turn off' means to switch something off, which is what you do to lights when leaving."
-    },
-    {
-      "unit": "vocab_phrasal",
-      "skill": "vocab_phrasal_s2",
-      "diff": "L",
-      "q": "The meeting was ___ until next Monday because the principal was unwell.",
-      "options": [
-        "put out",
-        "put away",
-        "put on",
-        "put off"
-      ],
-      "correctIndex": 3,
-      "explanation": "'Put off' means to postpone to a later time."
-    },
-    {
-      "unit": "vocab_phrasal",
-      "skill": "vocab_phrasal_s2",
-      "diff": "L",
-      "q": "I bumped ___ my old classmate at the night market last week.",
-      "options": [
-        "into",
-        "across",
-        "out",
-        "over"
+        "buy",
+        "sell",
+        "lend",
+        "lose"
       ],
       "correctIndex": 0,
-      "explanation": "'Run into' means to meet someone by chance."
+      "explanation": "To buy something is to pay for it."
     },
     {
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "L",
-      "q": "Please ___ the form and hand it to the clerk at the counter.",
+      "q": "The bus driver asked every ___ to show a ticket before boarding.",
       "options": [
-        "fill out of",
-        "fill with",
-        "fill in",
-        "fill up"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Fill in' a form means to complete the spaces; 'fill up' is used for containers."
-    },
-    {
-      "unit": "vocab_phrasal",
-      "skill": "vocab_phrasal_s2",
-      "diff": "L",
-      "q": "The children were told to ___ their toys before bedtime.",
-      "options": [
-        "put across",
-        "put away",
-        "put down",
-        "put up with"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Put away' means to tidy things into their proper place."
-    },
-    {
-      "unit": "vocab_phrasal",
-      "skill": "vocab_phrasal_s2",
-      "diff": "M",
-      "q": "Nadia had to ___ her younger brother while their parents were at work.",
-      "options": [
-        "look after",
-        "look forward to",
-        "look up to",
-        "look into"
+        "passenger",
+        "coach",
+        "champion",
+        "seller"
       ],
       "correctIndex": 0,
-      "explanation": "'Look after' someone means to take care of them."
+      "explanation": "A passenger travels on a bus or other vehicle."
+    },
+    {
+      "unit": "vocab_phrasal",
+      "skill": "vocab_phrasal_s2",
+      "diff": "L",
+      "q": "Our team scored the winning ___ just before the match ended.",
+      "options": [
+        "goal",
+        "diet",
+        "ferry",
+        "headache"
+      ],
+      "correctIndex": 0,
+      "explanation": "A goal scores a point in football."
+    },
+    {
+      "unit": "vocab_phrasal",
+      "skill": "vocab_phrasal_s2",
+      "diff": "L",
+      "q": "The ___ takes people and cars across the water.",
+      "options": [
+        "ferry",
+        "lorry",
+        "bicycle",
+        "tram"
+      ],
+      "correctIndex": 0,
+      "explanation": "A ferry carries passengers or vehicles across water."
+    },
+    {
+      "unit": "vocab_phrasal",
+      "skill": "vocab_phrasal_s2",
+      "diff": "L",
+      "q": "Farah will ___ newspapers to houses before school to earn money.",
+      "options": [
+        "deliver",
+        "borrow",
+        "lose",
+        "swap"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deliver means take something to its destination."
     },
     {
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "M",
-      "q": "The teacher asked the class to ___ the meaning of the unfamiliar word in the dictionary.",
+      "q": "After a long run, Amir stopped to rest because he felt ___.",
       "options": [
-        "look out",
-        "look into",
-        "look after",
-        "look up"
+        "tired",
+        "wooden",
+        "early",
+        "empty"
       ],
-      "correctIndex": 3,
-      "explanation": "'Look up' a word means to search for its meaning in a reference source."
+      "correctIndex": 0,
+      "explanation": "A long run can make a person feel tired."
     },
     {
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "M",
-      "q": "He is always showing ___ in front of his friends, which annoys his sister.",
+      "q": "The ___ trains the team and helps the players improve.",
       "options": [
-        "out",
-        "in",
-        "off",
-        "up"
+        "coach",
+        "passenger",
+        "customer",
+        "shopper"
       ],
-      "correctIndex": 2,
-      "explanation": "'Show off' means to behave in a way that draws attention in order to impress others."
+      "correctIndex": 0,
+      "explanation": "A coach trains and guides a team."
+    },
+    {
+      "unit": "vocab_phrasal",
+      "skill": "vocab_phrasal_s2",
+      "diff": "M",
+      "q": "My sister has a ___, so she is visiting the dentist.",
+      "options": [
+        "toothache",
+        "sunburn",
+        "cough",
+        "bee sting"
+      ],
+      "correctIndex": 0,
+      "explanation": "A dentist treats problems with teeth."
     },
     {
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "H",
-      "q": "The plan fell ___ because the transport costs were much higher than expected.",
+      "q": "Hana needs to ___ money for a new bicycle, so she puts some aside every week.",
       "options": [
-        "through",
-        "out",
-        "over",
-        "in"
+        "save",
+        "spend",
+        "lose",
+        "borrow"
       ],
       "correctIndex": 0,
-      "explanation": "'Fall through' means a plan fails to happen, which matches the unexpected costs."
+      "explanation": "To save money is to keep it for future use."
     },
     {
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "H",
-      "q": "I cannot ___ with this noise any longer; please lower the radio.",
+      "q": "We travelled over the sea by ___ and arrived at the island in an hour.",
       "options": [
-        "put down",
-        "put up",
-        "put on",
-        "put off"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Put up with' means to tolerate something annoying; the object 'with this noise' shows the particle needed."
-    },
-    {
-      "unit": "error_editing",
-      "skill": "error_editing_s1",
-      "diff": "L",
-      "q": "Choose the sentence with correct subject-verb agreement.",
-      "options": [
-        "The list of names were pinned on the board.",
-        "The list of names was pinned on the board.",
-        "The list of names were pin on the board.",
-        "The list of name were pinned on the board."
-      ],
-      "correctIndex": 1,
-      "explanation": "The subject is 'the list', which is singular, so the verb must be 'was'; 'of names' is only a modifier."
-    },
-    {
-      "unit": "error_editing",
-      "skill": "error_editing_s1",
-      "diff": "L",
-      "q": "Which sentence about \"each of the students\" is correct?",
-      "options": [
-        "Each of the students are finishing the test.",
-        "Each of the students were finished the test.",
-        "Each of the students have finished the test.",
-        "Each of the students has finished the test."
-      ],
-      "correctIndex": 3,
-      "explanation": "'Each' is always singular, so it takes 'has' even when followed by 'of the students'."
-    },
-    {
-      "unit": "error_editing",
-      "skill": "error_editing_s1",
-      "diff": "L",
-      "q": "Which \"There is / There are\" sentence is correct?",
-      "options": [
-        "There are many reasons to join the club.",
-        "There are many reason to join the club.",
-        "There is many reason to join the club.",
-        "There is many reasons to join the club."
+        "ship",
+        "lorry",
+        "tram",
+        "bicycle"
       ],
       "correctIndex": 0,
-      "explanation": "The true subject after 'There' is 'many reasons', which is plural, so the verb is 'are'."
+      "explanation": "A ship travels on water."
     },
     {
       "unit": "error_editing",
       "skill": "error_editing_s1",
       "diff": "L",
-      "q": "Which sentence has no error?",
+      "q": "The children ___ in the park every evening.",
       "options": [
-        "My brother and I is going to the same school.",
-        "My brother and I goes to the same school.",
-        "My brother and I go to the same school.",
-        "My brother and I going to the same school."
-      ],
-      "correctIndex": 2,
-      "explanation": "Two subjects joined by 'and' form a plural subject, so the verb is 'go'."
-    },
-    {
-      "unit": "error_editing",
-      "skill": "error_editing_s1",
-      "diff": "L",
-      "q": "Choose the correct sentence.",
-      "options": [
-        "The news on the radio were worrying.",
-        "The news on the radio was worrying.",
-        "The news on the radio are worrying.",
-        "The news on the radio been worrying."
-      ],
-      "correctIndex": 1,
-      "explanation": "'News' is an uncountable noun that takes a singular verb: 'the news ... was'."
-    },
-    {
-      "unit": "error_editing",
-      "skill": "error_editing_s1",
-      "diff": "M",
-      "q": "Which \"neither ... nor\" sentence has the correct verb?",
-      "options": [
-        "Neither the teacher nor the students were ready.",
-        "Neither the teacher or the students were ready.",
-        "Neither the teacher and the students were ready.",
-        "Neither the teacher nor the students was ready."
+        "play",
+        "plays",
+        "playing",
+        "is play"
       ],
       "correctIndex": 0,
-      "explanation": "With 'neither ... nor', the verb agrees with the nearer subject 'students', which is plural."
+      "explanation": "A plural subject takes play in the present simple."
+    },
+    {
+      "unit": "error_editing",
+      "skill": "error_editing_s1",
+      "diff": "L",
+      "q": "My brother ___ his bicycle yesterday.",
+      "options": [
+        "repaired",
+        "repairs",
+        "repairing",
+        "is repair"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yesterday calls for the past simple."
+    },
+    {
+      "unit": "error_editing",
+      "skill": "error_editing_s1",
+      "diff": "L",
+      "q": "There ___ two books on the table.",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use are with a plural noun."
+    },
+    {
+      "unit": "error_editing",
+      "skill": "error_editing_s1",
+      "diff": "L",
+      "q": "The girls ___ a poster now.",
+      "options": [
+        "are making",
+        "is making",
+        "makes",
+        "made"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use are making for a current action with a plural subject."
+    },
+    {
+      "unit": "error_editing",
+      "skill": "error_editing_s1",
+      "diff": "L",
+      "q": "My mother ___ breakfast every morning.",
+      "options": [
+        "cooks",
+        "cook",
+        "cooking",
+        "are cooking"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use cooks for a regular action with a singular subject."
     },
     {
       "unit": "error_editing",
       "skill": "error_editing_s1",
       "diff": "M",
-      "q": "Which sentence about \"everyone in the Science Club\" is correct?",
+      "q": "The cat ___ under the chair yesterday.",
       "options": [
-        "Everyone in the Science Club have brought their permission slip.",
-        "Everyone in the Science Club has bring their permission slip.",
-        "Everyone in the Science Club have bring their permission slip.",
-        "Everyone in the Science Club has brought their permission slip."
+        "slept",
+        "sleep",
+        "sleeps",
+        "sleeping"
       ],
-      "correctIndex": 3,
-      "explanation": "'Everyone' is singular and takes 'has'; 'their' is acceptable, and the other options break agreement or use the wrong verb form."
+      "correctIndex": 0,
+      "explanation": "Use the past simple for yesterday."
     },
     {
       "unit": "error_editing",
       "skill": "error_editing_s1",
       "diff": "M",
-      "q": "Which sentence contains an error in agreement?",
+      "q": "Aiman ___ to school by bus every day.",
       "options": [
-        "The scissors are in the drawer.",
-        "The pair of scissors is in the drawer.",
-        "The scissors was in the drawer.",
-        "The scissors were in the drawer."
+        "goes",
+        "go",
+        "going",
+        "are going"
       ],
-      "correctIndex": 2,
-      "explanation": "'Scissors' is a plural-only noun, so 'was' is wrong; 'the scissors were' or 'the pair of scissors was' would both work."
+      "correctIndex": 0,
+      "explanation": "Use goes with a singular subject in the present simple."
+    },
+    {
+      "unit": "error_editing",
+      "skill": "error_editing_s1",
+      "diff": "M",
+      "q": "The pupils ___ their teacher now.",
+      "options": [
+        "are listening to",
+        "is listening to",
+        "listens to",
+        "listened to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use are listening for a current action with a plural subject."
     },
     {
       "unit": "error_editing",
       "skill": "error_editing_s1",
       "diff": "H",
-      "q": "Which sentence is correct?",
+      "q": "Yesterday we ___ a story in class.",
       "options": [
-        "The number of pupils who take the bus has increased.",
-        "The number of pupils who take the bus are increasing.",
-        "The number of pupils who take the bus have increased.",
-        "A number of pupils who take the bus has increased."
+        "read",
+        "reads",
+        "reading",
+        "are read"
       ],
       "correctIndex": 0,
-      "explanation": "'The number of' is singular and takes 'has'; 'a number of' would be plural and take 'have'."
+      "explanation": "The past form of read is spelled read."
     },
     {
       "unit": "error_editing",
       "skill": "error_editing_s1",
       "diff": "H",
-      "q": "Which sentence states the distance correctly?",
+      "q": "She ___ her project already.",
       "options": [
-        "Ten kilometres are a long way to walk in the heat.",
-        "Ten kilometres is a long way to walk in the heat.",
-        "Ten kilometres were a long way to walk in the heat.",
-        "Ten kilometres have been a long way to walk in the heat."
+        "has finished",
+        "have finished",
+        "finishing",
+        "finish"
       ],
-      "correctIndex": 1,
-      "explanation": "A distance is treated as a single quantity, so it takes a singular verb: 'ten kilometres is'."
+      "correctIndex": 0,
+      "explanation": "Use has with a singular subject in the present perfect."
     },
     {
       "unit": "error_editing",
@@ -1700,15 +1700,15 @@
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s2",
       "diff": "L",
-      "q": "If you finish your homework early, you ___ watch television.",
+      "q": "Pupils ___ wear helmets on this ride; it is a rule.",
       "options": [
-        "can",
-        "could",
-        "would",
-        "must"
+        "must",
+        "must not",
+        "do not have to",
+        "did not have to"
       ],
       "correctIndex": 0,
-      "explanation": "The first conditional allows 'can' in the main clause to show a permitted result."
+      "explanation": "Must expresses an obligation."
     },
     {
       "unit": "grammar_tenses",
@@ -1728,43 +1728,43 @@
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s2",
       "diff": "M",
-      "q": "You ___ have checked the address; the parcel went to the wrong house.",
+      "q": "There is ___ water left in the bottle.",
       "options": [
-        "must",
-        "should",
-        "might",
-        "can"
+        "a little",
+        "a few",
+        "many",
+        "both"
       ],
-      "correctIndex": 1,
-      "explanation": "'Should have' plus a past participle criticises a past failure to act."
+      "correctIndex": 0,
+      "explanation": "A little is used with an uncountable noun."
     },
     {
       "unit": "grammar_tenses",
       "skill": "grammar_tenses_s1",
       "diff": "H",
-      "q": "No sooner ___ the announcement than the pupils cheered.",
+      "q": "Nadia ___ in the school choir since 2022.",
       "options": [
-        "had the teacher made",
-        "the teacher had made",
-        "did the teacher make",
-        "the teacher made"
+        "has sung",
+        "sang",
+        "sings",
+        "is sing"
       ],
       "correctIndex": 0,
-      "explanation": "'No sooner' at the start requires inversion: 'had the teacher made'."
+      "explanation": "Use the present perfect with since to describe an activity continuing from a starting point."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s1",
       "diff": "L",
-      "q": "\"I need more time,\" said Lim. Lim said that he ___ more time.",
+      "q": "Ask politely: \"Where is the station?\" Could you tell me ___?",
       "options": [
-        "was needing",
-        "needs",
-        "needed",
-        "need"
+        "where the station is",
+        "where is the station",
+        "where the station are",
+        "where the station be"
       ],
-      "correctIndex": 2,
-      "explanation": "Present simple 'need' shifts back to past simple 'needed' after a past reporting verb."
+      "correctIndex": 0,
+      "explanation": "Indirect questions use statement word order."
     },
     {
       "unit": "reported_passive",
@@ -1774,7 +1774,7 @@
       "options": [
         "is",
         "are",
-        "was",
+        "do",
         "were"
       ],
       "correctIndex": 0,
@@ -1784,43 +1784,43 @@
       "unit": "reported_passive",
       "skill": "reported_passive_s1",
       "diff": "M",
-      "q": "\"Will you join the trip?\" the teacher asked. The teacher asked whether I ___ join the trip.",
+      "q": "Ask politely: \"What time does the shop open?\" Do you know ___?",
       "options": [
-        "can",
-        "may",
-        "will",
-        "would"
+        "what time the shop opens",
+        "what time does the shop open",
+        "what time the shop open",
+        "what time the shop opening"
       ],
-      "correctIndex": 3,
-      "explanation": "'Will' shifts back to 'would' when a question is reported with a past reporting verb."
+      "correctIndex": 0,
+      "explanation": "Use statement word order in an indirect question."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s2",
       "diff": "M",
-      "q": "The broken window ___ before the inspection next week.",
+      "q": "The broken window ___ repaired yesterday.",
       "options": [
-        "must repair",
-        "must be repaired",
-        "must repairing",
-        "must been repaired"
+        "was",
+        "were",
+        "is",
+        "are"
       ],
-      "correctIndex": 1,
-      "explanation": "A modal passive is 'modal + be + past participle': 'must be repaired'."
+      "correctIndex": 0,
+      "explanation": "Use was with a singular subject in the past simple passive."
     },
     {
       "unit": "reported_passive",
       "skill": "reported_passive_s2",
       "diff": "H",
-      "q": "The pupils were made ___ the hall after the concert.",
+      "q": "The letters ___ delivered every morning.",
       "options": [
-        "to clean",
-        "cleaning",
-        "cleaned",
-        "clean"
+        "are",
+        "is",
+        "was",
+        "be"
       ],
       "correctIndex": 0,
-      "explanation": "After the passive of 'make', the infinitive keeps 'to': 'were made to clean'."
+      "explanation": "Use are with a plural subject in the present simple passive."
     },
     {
       "unit": "vocab_phrasal",
@@ -1840,15 +1840,15 @@
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "L",
-      "q": "Please ___ your shoes before entering the house.",
+      "q": "Ravi ___ money by washing cars on Saturdays.",
       "options": [
-        "take off",
-        "take up",
-        "take in",
-        "take after"
+        "earns",
+        "borrows",
+        "spends",
+        "loses"
       ],
       "correctIndex": 0,
-      "explanation": "'Take off' means to remove clothing or footwear."
+      "explanation": "Earns means receives money for work."
     },
     {
       "unit": "vocab_phrasal",
@@ -1868,15 +1868,15 @@
       "unit": "vocab_phrasal",
       "skill": "vocab_phrasal_s2",
       "diff": "M",
-      "q": "The meeting was ___ because the chairperson had lost her voice.",
+      "q": "The players thanked their ___ for helping them prepare for the match.",
       "options": [
-        "called for",
-        "called off",
-        "called on",
-        "called up"
+        "coach",
+        "passenger",
+        "customer",
+        "dentist"
       ],
-      "correctIndex": 1,
-      "explanation": "'Call off' means to cancel."
+      "correctIndex": 0,
+      "explanation": "A coach helps train a team."
     },
     {
       "unit": "vocab_phrasal",
@@ -1924,15 +1924,15 @@
       "unit": "error_editing",
       "skill": "error_editing_s1",
       "diff": "M",
-      "q": "Which sentence with \"Either ... or\" has the correct verb?",
+      "q": "My friends ___ to the library every Friday.",
       "options": [
-        "Either the monitors or the teacher are having the keys.",
-        "Either the monitors or the teacher have keys.",
-        "Either the monitors or the teacher have the keys.",
-        "Either the monitors or the teacher has the keys."
+        "go",
+        "goes",
+        "going",
+        "is go"
       ],
-      "correctIndex": 3,
-      "explanation": "With 'either ... or', the verb agrees with the nearer subject 'the teacher', which is singular."
+      "correctIndex": 0,
+      "explanation": "A plural subject takes go in the present simple."
     },
     {
       "unit": "error_editing",
@@ -1952,15 +1952,15 @@
       "unit": "error_editing",
       "skill": "error_editing_s1",
       "diff": "H",
-      "q": "Which sentence correctly uses \"Neither of\" with a verb?",
+      "q": "Yesterday, the teacher ___ the class a story.",
       "options": [
-        "Neither of the answers was correct.",
-        "Neither of the answers are correct.",
-        "Neither of the answer were correct.",
-        "Neither of the answers were correct."
+        "told",
+        "tell",
+        "tells",
+        "telling"
       ],
       "correctIndex": 0,
-      "explanation": "'Neither of' is treated as singular and takes 'was' in formal written English."
+      "explanation": "Yesterday calls for the past simple."
     },
     {
       "unit": "reading",

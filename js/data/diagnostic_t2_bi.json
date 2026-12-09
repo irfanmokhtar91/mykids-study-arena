@@ -6,7 +6,7 @@
       "grade_level": "t2",
       "chapter_id": "grammar_tenses",
       "topic_name": "Grammar",
-      "subtopic_name": "Tenses / Modals and conditional practice (extension)",
+      "subtopic_name": "Tenses / Modals and quantifiers",
       "prerequisite_node_id": null,
       "expected_time_ms": 45000,
       "bloom_level": "Apply"
@@ -16,8 +16,8 @@
       "subject": "bi",
       "grade_level": "t2",
       "chapter_id": "reported_passive",
-      "topic_name": "Speech and voice",
-      "subtopic_name": "Reported speech (extension) / Passive voice",
+      "topic_name": "Indirect questions and passive voice",
+      "subtopic_name": "Indirect questions / Passive voice",
       "prerequisite_node_id": "t2_bi_grammar_tenses",
       "expected_time_ms": 45000,
       "bloom_level": "Apply"
@@ -28,7 +28,7 @@
       "grade_level": "t2",
       "chapter_id": "vocab_phrasal",
       "topic_name": "Vocabulary",
-      "subtopic_name": "Context clues / Phrasal verbs (extension)",
+      "subtopic_name": "Context clues / Theme vocabulary in context",
       "prerequisite_node_id": null,
       "expected_time_ms": 45000,
       "bloom_level": "Apply"
@@ -90,15 +90,15 @@
       "difficulty_1_to_5": 2,
       "diff": "L",
       "exam_part": "A",
-      "prompt_text": "If you finish your homework early, you ___ watch television.",
+      "prompt_text": "Pupils ___ wear helmets on this ride; it is a rule.",
       "options_json": {
-        "A": "could",
-        "B": "can",
-        "C": "would",
-        "D": "must"
+        "A": "must not",
+        "B": "must",
+        "C": "do not have to",
+        "D": "did not have to"
       },
       "correct_option": "B",
-      "explanation_text": "The first conditional allows 'can' in the main clause to show a permitted result."
+      "explanation_text": "Must expresses an obligation."
     },
     {
       "id": "t2_bi_grammar_tenses_q3",
@@ -122,15 +122,15 @@
       "difficulty_1_to_5": 3,
       "diff": "M",
       "exam_part": "A",
-      "prompt_text": "You ___ have checked the address; the parcel went to the wrong house.",
+      "prompt_text": "There is ___ water left in the bottle.",
       "options_json": {
-        "A": "must",
-        "B": "can",
-        "C": "might",
-        "D": "should"
+        "A": "both",
+        "B": "a few",
+        "C": "many",
+        "D": "a little"
       },
       "correct_option": "D",
-      "explanation_text": "'Should have' plus a past participle criticises a past failure to act."
+      "explanation_text": "A little is used with an uncountable noun."
     },
     {
       "id": "t2_bi_grammar_tenses_q5",
@@ -138,15 +138,15 @@
       "difficulty_1_to_5": 4,
       "diff": "H",
       "exam_part": "A",
-      "prompt_text": "No sooner ___ the announcement than the pupils cheered.",
+      "prompt_text": "Nadia ___ in the school choir since 2022.",
       "options_json": {
-        "A": "had the teacher made",
-        "B": "the teacher had made",
-        "C": "did the teacher make",
-        "D": "the teacher made"
+        "A": "has sung",
+        "B": "sang",
+        "C": "sings",
+        "D": "is sing"
       },
       "correct_option": "A",
-      "explanation_text": "'No sooner' at the start requires inversion: 'had the teacher made'."
+      "explanation_text": "Use the present perfect with since to describe an activity continuing from a starting point."
     },
     {
       "id": "t2_bi_reported_passive_q1",
@@ -154,15 +154,15 @@
       "difficulty_1_to_5": 1,
       "diff": "L",
       "exam_part": "A",
-      "prompt_text": "\"I need more time,\" said Lim. Lim said that he ___ more time.",
+      "prompt_text": "Ask politely: \"Where is the station?\" Could you tell me ___?",
       "options_json": {
-        "A": "was needing",
-        "B": "needed",
-        "C": "needs",
-        "D": "need"
+        "A": "where is the station",
+        "B": "where the station is",
+        "C": "where the station are",
+        "D": "where the station be"
       },
       "correct_option": "B",
-      "explanation_text": "Present simple 'need' shifts back to past simple 'needed' after a past reporting verb."
+      "explanation_text": "Indirect questions use statement word order."
     },
     {
       "id": "t2_bi_reported_passive_q2",
@@ -172,7 +172,7 @@
       "exam_part": "A",
       "prompt_text": "The classroom ___ swept every evening by the duty pupils.",
       "options_json": {
-        "A": "was",
+        "A": "do",
         "B": "are",
         "C": "is",
         "D": "were"
@@ -186,15 +186,15 @@
       "difficulty_1_to_5": 3,
       "diff": "M",
       "exam_part": "A",
-      "prompt_text": "\"Will you join the trip?\" the teacher asked. The teacher asked whether I ___ join the trip.",
+      "prompt_text": "Ask politely: \"What time does the shop open?\" Do you know ___?",
       "options_json": {
-        "A": "can",
-        "B": "may",
-        "C": "will",
-        "D": "would"
+        "A": "what time the shop opening",
+        "B": "what time does the shop open",
+        "C": "what time the shop open",
+        "D": "what time the shop opens"
       },
       "correct_option": "D",
-      "explanation_text": "'Will' shifts back to 'would' when a question is reported with a past reporting verb."
+      "explanation_text": "Use statement word order in an indirect question."
     },
     {
       "id": "t2_bi_reported_passive_q4",
@@ -202,15 +202,15 @@
       "difficulty_1_to_5": 3,
       "diff": "M",
       "exam_part": "A",
-      "prompt_text": "The broken window ___ before the inspection next week.",
+      "prompt_text": "The broken window ___ repaired yesterday.",
       "options_json": {
-        "A": "must be repaired",
-        "B": "must repair",
-        "C": "must repairing",
-        "D": "must been repaired"
+        "A": "was",
+        "B": "were",
+        "C": "is",
+        "D": "are"
       },
       "correct_option": "A",
-      "explanation_text": "A modal passive is 'modal + be + past participle': 'must be repaired'."
+      "explanation_text": "Use was with a singular subject in the past simple passive."
     },
     {
       "id": "t2_bi_reported_passive_q5",
@@ -218,15 +218,15 @@
       "difficulty_1_to_5": 4,
       "diff": "H",
       "exam_part": "A",
-      "prompt_text": "The pupils were made ___ the hall after the concert.",
+      "prompt_text": "The letters ___ delivered every morning.",
       "options_json": {
-        "A": "cleaning",
-        "B": "to clean",
-        "C": "cleaned",
-        "D": "clean"
+        "A": "is",
+        "B": "are",
+        "C": "was",
+        "D": "be"
       },
       "correct_option": "B",
-      "explanation_text": "After the passive of 'make', the infinitive keeps 'to': 'were made to clean'."
+      "explanation_text": "Use are with a plural subject in the present simple passive."
     },
     {
       "id": "t2_bi_vocab_phrasal_q1",
@@ -250,15 +250,15 @@
       "difficulty_1_to_5": 2,
       "diff": "L",
       "exam_part": "A",
-      "prompt_text": "Please ___ your shoes before entering the house.",
+      "prompt_text": "Ravi ___ money by washing cars on Saturdays.",
       "options_json": {
-        "A": "take after",
-        "B": "take up",
-        "C": "take in",
-        "D": "take off"
+        "A": "loses",
+        "B": "borrows",
+        "C": "spends",
+        "D": "earns"
       },
       "correct_option": "D",
-      "explanation_text": "'Take off' means to remove clothing or footwear."
+      "explanation_text": "Earns means receives money for work."
     },
     {
       "id": "t2_bi_vocab_phrasal_q3",
@@ -282,15 +282,15 @@
       "difficulty_1_to_5": 3,
       "diff": "M",
       "exam_part": "A",
-      "prompt_text": "The meeting was ___ because the chairperson had lost her voice.",
+      "prompt_text": "The players thanked their ___ for helping them prepare for the match.",
       "options_json": {
-        "A": "called for",
-        "B": "called off",
-        "C": "called on",
-        "D": "called up"
+        "A": "passenger",
+        "B": "coach",
+        "C": "customer",
+        "D": "dentist"
       },
       "correct_option": "B",
-      "explanation_text": "'Call off' means to cancel."
+      "explanation_text": "A coach helps train a team."
     },
     {
       "id": "t2_bi_vocab_phrasal_q5",
@@ -346,15 +346,15 @@
       "difficulty_1_to_5": 3,
       "diff": "M",
       "exam_part": "A",
-      "prompt_text": "Which sentence with \"Either ... or\" has the correct verb?",
+      "prompt_text": "My friends ___ to the library every Friday.",
       "options_json": {
-        "A": "Either the monitors or the teacher are having the keys.",
-        "B": "Either the monitors or the teacher has the keys.",
-        "C": "Either the monitors or the teacher have the keys.",
-        "D": "Either the monitors or the teacher have keys."
+        "A": "goes",
+        "B": "go",
+        "C": "going",
+        "D": "is go"
       },
       "correct_option": "B",
-      "explanation_text": "With 'either ... or', the verb agrees with the nearer subject 'the teacher', which is singular."
+      "explanation_text": "A plural subject takes go in the present simple."
     },
     {
       "id": "t2_bi_error_editing_q4",
@@ -378,15 +378,15 @@
       "difficulty_1_to_5": 4,
       "diff": "H",
       "exam_part": "A",
-      "prompt_text": "Which sentence correctly uses \"Neither of\" with a verb?",
+      "prompt_text": "Yesterday, the teacher ___ the class a story.",
       "options_json": {
-        "A": "Neither of the answers were correct.",
-        "B": "Neither of the answers are correct.",
-        "C": "Neither of the answer were correct.",
-        "D": "Neither of the answers was correct."
+        "A": "telling",
+        "B": "tell",
+        "C": "tells",
+        "D": "told"
       },
       "correct_option": "D",
-      "explanation_text": "'Neither of' is treated as singular and takes 'was' in formal written English."
+      "explanation_text": "Yesterday calls for the past simple."
     },
     {
       "id": "t2_bi_reading_q1",

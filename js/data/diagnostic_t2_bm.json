@@ -17,7 +17,7 @@
       "grade_level": "t2",
       "chapter_id": "sintaksis",
       "topic_name": "Sintaksis",
-      "subtopic_name": "Pola ayat / Ayat majmuk",
+      "subtopic_name": "Pola ayat / Jenis ayat",
       "prerequisite_node_id": "t2_bm_morfologi",
       "expected_time_ms": 45000,
       "bloom_level": "Apply"
@@ -39,7 +39,7 @@
       "grade_level": "t2",
       "chapter_id": "komsas",
       "topic_name": "KOMSAS",
-      "subtopic_name": "Gaya bahasa / Nilai",
+      "subtopic_name": "Tema dan pengajaran / Nilai",
       "prerequisite_node_id": null,
       "expected_time_ms": 45000,
       "bloom_level": "Apply"
@@ -191,15 +191,15 @@
       "difficulty_1_to_5": 3,
       "diff": "M",
       "exam_part": "A",
-      "prompt_text": "Saya percaya bahawa dia jujur. Apakah jenis klausa bawahan dalam ayat ini?",
+      "prompt_text": "Pilih ayat tunggal yang betul.",
       "options_json": {
-        "A": "Pancangan komplemen",
-        "B": "Pancangan relatif",
-        "C": "Pancangan keterangan",
-        "D": "Gabungan"
+        "A": "Aina membaca buku di perpustakaan.",
+        "B": "Apabila hujan turun, kami pulang.",
+        "C": "Walaupun letih, dia terus berlatih.",
+        "D": "Aina membaca buku kerana esok ujian."
       },
       "correct_option": "A",
-      "explanation_text": "'Bahawa dia jujur' ialah klausa komplemen yang menjadi objek kata kerja 'percaya'."
+      "explanation_text": "Ayat itu mempunyai satu subjek dan satu predikat."
     },
     {
       "id": "t2_bm_sintaksis_q5",
@@ -207,15 +207,15 @@
       "difficulty_1_to_5": 4,
       "diff": "H",
       "exam_part": "A",
-      "prompt_text": "Murid yang rajin itu berjaya kerana dia berdisiplin. Apakah jenis ayat majmuk ini?",
+      "prompt_text": "Pilih ayat tanya yang sesuai untuk mendapatkan maklumat tentang tempat.",
       "options_json": {
-        "A": "Ayat majmuk gabungan",
-        "B": "Ayat majmuk campuran",
-        "C": "Ayat majmuk pancangan relatif sahaja",
-        "D": "Ayat tunggal"
+        "A": "Bilakah pertandingan itu bermula?",
+        "B": "Di manakah pertandingan itu diadakan?",
+        "C": "Mengapakah pertandingan itu ditangguhkan?",
+        "D": "Siapakah pemenang pertandingan itu?"
       },
       "correct_option": "B",
-      "explanation_text": "Ayat ini mengandungi klausa relatif 'yang rajin itu' dan klausa keterangan sebab 'kerana dia berdisiplin'."
+      "explanation_text": "Kata tanya 'di mana' menanyakan tempat."
     },
     {
       "id": "t2_bm_peribahasa_q1",
@@ -303,15 +303,15 @@
       "difficulty_1_to_5": 1,
       "diff": "L",
       "exam_part": "A",
-      "prompt_text": "Baca baris puisi ini: 'Bulan tersenyum memandang bumi.' Apakah gaya bahasa dalam baris ini?",
+      "prompt_text": "Baca puisi: 'Ibu berjaga sepanjang malam, menjaga anak yang demam.' Apakah nilai yang digambarkan?",
       "options_json": {
-        "A": "Simile",
-        "B": "Hiperbola",
-        "C": "Metafora",
-        "D": "Personifikasi"
+        "A": "Keberanian",
+        "B": "Kemewahan",
+        "C": "Kesombongan",
+        "D": "Kasih sayang"
       },
       "correct_option": "D",
-      "explanation_text": "Bulan diberi sifat manusia, iaitu tersenyum, jadi ini personifikasi."
+      "explanation_text": "Ibu menjaga anaknya yang sakit kerana kasih sayang."
     },
     {
       "id": "t2_bm_komsas_q2",
@@ -319,15 +319,15 @@
       "difficulty_1_to_5": 2,
       "diff": "L",
       "exam_part": "A",
-      "prompt_text": "Baca baris puisi ini: 'Wajahnya bersinar seperti lampu neon.' Apakah gaya bahasa dalam baris ini?",
+      "prompt_text": "Baca puisi: 'Kami menanam pokok bersama, agar bumi kekal hijau.' Apakah tema yang paling sesuai?",
       "options_json": {
-        "A": "Simile",
-        "B": "Metafora",
-        "C": "Personifikasi",
-        "D": "Epifora"
+        "A": "Menjaga alam sekitar",
+        "B": "Mengumpul kekayaan",
+        "C": "Persaingan dalam sukan",
+        "D": "Perjalanan ke bandar"
       },
       "correct_option": "A",
-      "explanation_text": "Kata 'seperti' menunjukkan perbandingan langsung, iaitu simile."
+      "explanation_text": "Menanam pokok untuk menghijaukan bumi menunjukkan usaha menjaga alam sekitar."
     },
     {
       "id": "t2_bm_komsas_q3",
@@ -335,15 +335,15 @@
       "difficulty_1_to_5": 3,
       "diff": "M",
       "exam_part": "A",
-      "prompt_text": "Baca baris puisi ini: 'Dia singa di medan perang.' Apakah gaya bahasa dalam baris ini?",
+      "prompt_text": "Baca petikan: 'Lina memulangkan dompet yang dijumpainya kepada pemiliknya.' Apakah pengajaran yang sesuai?",
       "options_json": {
-        "A": "Simile",
-        "B": "Metafora",
-        "C": "Litotes",
-        "D": "Aliterasi"
+        "A": "Kita perlu menyimpan barang yang dijumpai.",
+        "B": "Kita hendaklah jujur dan memulangkan barang kepada pemiliknya.",
+        "C": "Kita mesti mengabaikan orang lain.",
+        "D": "Kita hendaklah mengejar hadiah."
       },
       "correct_option": "B",
-      "explanation_text": "Dia dibandingkan secara langsung dengan singa tanpa kata perbandingan, jadi ini metafora."
+      "explanation_text": "Tindakan Lina mengajar kita supaya jujur dan memulangkan barang kepada pemilik."
     },
     {
       "id": "t2_bm_komsas_q4",
@@ -367,15 +367,15 @@
       "difficulty_1_to_5": 4,
       "diff": "H",
       "exam_part": "A",
-      "prompt_text": "Baca baris ini: 'Daun-daun menangis; angin seperti pemuzik.' Apakah gaya bahasa dalam baris ini?",
+      "prompt_text": "Baca puisi: 'Walau gagal sekali, aku mencuba lagi hingga berjaya.' Apakah pengajaran yang sesuai?",
       "options_json": {
-        "A": "Metafora dan hiperbola",
-        "B": "Simile dan litotes",
-        "C": "Anafora dan epifora",
-        "D": "Personifikasi dan simile"
+        "A": "Kita harus cepat berputus asa.",
+        "B": "Kita harus mengelakkan cabaran.",
+        "C": "Kita harus menunggu bantuan sepanjang masa.",
+        "D": "Kita hendaklah gigih mencuba walaupun menghadapi kegagalan."
       },
       "correct_option": "D",
-      "explanation_text": "'Daun-daun menangis' ialah personifikasi manakala 'angin seperti pemuzik' ialah simile."
+      "explanation_text": "Penyair terus mencuba selepas gagal, menunjukkan kegigihan."
     },
     {
       "id": "t2_bm_pemahaman_q1",
@@ -436,7 +436,7 @@
         "A": "Bas sekolah rosak setiap hari",
         "B": "Murid tidak mahu menaiki bas",
         "C": "Jalan ke sekolah sangat lapang",
-        "D": "Kesesakan jalan menyebabkan murid lewat dan terpaksa berjalan kaki"
+        "D": "Bas lewat ketika jalan sesak dan murid perlu berjalan kaki"
       },
       "correct_option": "D",
       "explanation_text": "Kesesakan jalan menyebabkan bas lewat dan murid terpaksa berjalan kaki sebahagian perjalanan."

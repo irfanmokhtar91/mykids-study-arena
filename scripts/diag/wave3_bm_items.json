@@ -18,7 +18,7 @@
       "unit": "morfologi",
       "skill": "morfologi_s1",
       "diff": "L",
-      "q": "Dia berlari dengan pantas ke sekolah. Apakah golongan kata bagi perkataan 'dengan'?",
+      "q": "Dia berlari dengan rakannya ke sekolah. Apakah golongan kata bagi perkataan 'dengan'?",
       "options": [
         "Kata seru",
         "Kata sendi nama",
@@ -26,7 +26,7 @@
         "Kata perintah"
       ],
       "correctIndex": 1,
-      "explanation": "'Dengan' ialah kata sendi nama yang menghubungkan frasa 'berlari' dengan frasa 'pantas'."
+      "explanation": "'Dengan' ialah kata sendi nama yang hadir sebelum frasa nama 'rakannya'."
     },
     {
       "unit": "morfologi",
@@ -424,141 +424,141 @@
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "L",
-      "q": "Dia membaca buku dan adiknya menonton televisyen. Apakah jenis ayat majmuk ini?",
+      "q": "Pilih ayat penyata.",
       "options": [
-        "Ayat majmuk pancangan relatif",
-        "Ayat majmuk pancangan komplemen",
-        "Ayat majmuk gabungan",
-        "Ayat tunggal"
+        "Tolong tutup pintu itu.",
+        "Adakah pintu itu terbuka?",
+        "Pintu itu sudah ditutup.",
+        "Wah, cantiknya pintu itu!"
       ],
       "correctIndex": 2,
-      "explanation": "Dua klausa setara digabungkan dengan kata hubung 'dan', jadi ini ayat majmuk gabungan."
+      "explanation": "Ayat penyata menyampaikan maklumat."
     },
     {
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "M",
-      "q": "Saya tahu bahawa dia murid yang pandai. Apakah jenis pancangan bagi klausa 'bahawa dia murid yang pandai'?",
+      "q": "Pilih ayat tanya yang menanyakan masa.",
       "options": [
-        "Pancangan relatif",
-        "Pancangan keterangan",
-        "Gabungan",
-        "Pancangan komplemen"
+        "Bilakah bas itu tiba?",
+        "Di manakah bas itu berhenti?",
+        "Siapakah pemandu bas itu?",
+        "Mengapakah bas itu lewat?"
       ],
-      "correctIndex": 3,
-      "explanation": "Kata hubung 'bahawa' menandakan klausa komplemen yang menjadi objek kata kerja 'tahu'."
+      "correctIndex": 0,
+      "explanation": "Bilakah digunakan untuk menanyakan masa."
     },
     {
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "L",
-      "q": "Jika hujan lebat, kami tidak akan ke padang. Apakah jenis klausa bawahan ini?",
+      "q": "Pilih ayat perintah yang sopan.",
       "options": [
-        "Keterangan syarat",
-        "Keterangan masa",
-        "Keterangan cara",
-        "Keterangan sebab"
+        "Kamu menutup tingkap.",
+        "Sila tutup tingkap itu.",
+        "Tingkap itu tertutup.",
+        "Adakah tingkap itu terbuka?"
       ],
-      "correctIndex": 0,
-      "explanation": "'Jika' menandakan syarat yang mesti dipenuhi."
+      "correctIndex": 1,
+      "explanation": "Sila digunakan untuk menyampaikan permintaan dengan sopan."
     },
     {
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "M",
-      "q": "Orang yang memakai baju merah itu kawan saya. Apakah jenis pancangan dalam ayat ini?",
+      "q": "Pilih ayat seruan.",
       "options": [
-        "Pancangan komplemen",
-        "Pancangan relatif",
-        "Pancangan keterangan",
-        "Gabungan"
+        "Cuaca hari ini cerah.",
+        "Bilakah hujan akan turun?",
+        "Tutup tingkap itu.",
+        "Amboi, cantiknya pelangi itu!"
       ],
-      "correctIndex": 1,
-      "explanation": "'Yang memakai baju merah itu' ialah klausa relatif yang menerangkan 'orang'."
+      "correctIndex": 3,
+      "explanation": "Ayat seruan menyatakan perasaan kagum."
     },
     {
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "L",
-      "q": "Dia berlari kerana dia takut akan anjing itu. Apakah jenis klausa bawahan ini?",
+      "q": "Pilih ayat tunggal.",
       "options": [
-        "Keterangan syarat",
-        "Keterangan tujuan",
-        "Keterangan sebab",
-        "Keterangan pertentangan"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Kerana' menandakan sebab berlakunya perbuatan."
-    },
-    {
-      "unit": "sintaksis",
-      "skill": "sintaksis_s2",
-      "diff": "M",
-      "q": "Walaupun letih, dia tetap menyiapkan kerja rumah. Apakah jenis klausa bawahan ini?",
-      "options": [
-        "Keterangan syarat",
-        "Keterangan cara",
-        "Keterangan masa",
-        "Keterangan pertentangan"
-      ],
-      "correctIndex": 3,
-      "explanation": "'Walaupun' menandakan pertentangan antara keadaan letih dengan tindakan yang diteruskan."
-    },
-    {
-      "unit": "sintaksis",
-      "skill": "sintaksis_s2",
-      "diff": "M",
-      "q": "Pilih ayat majmuk gabungan yang betul untuk menggabungkan: Siti menyanyi. Siti menari.",
-      "options": [
-        "Siti menyanyi dan menari.",
-        "Siti menyanyi kerana menari.",
-        "Siti menyanyi yang menari.",
-        "Siti menyanyi bahawa menari."
+        "Murid itu menyiram pokok di taman.",
+        "Murid itu pulang apabila hujan turun.",
+        "Dia membaca dan adiknya menulis.",
+        "Jika hujan turun, kami pulang."
       ],
       "correctIndex": 0,
-      "explanation": "Kata hubung 'dan' menggabungkan dua predikat yang setara."
+      "explanation": "Ayat itu mempunyai satu subjek dan satu predikat."
     },
     {
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "M",
-      "q": "Dia bukan bodoh, tetapi dia malas. Apakah jenis ayat majmuk ini?",
+      "q": "Pilih soalan yang sesuai untuk jawapan: Pertandingan itu diadakan di dewan sekolah.",
       "options": [
-        "Ayat majmuk pancangan",
-        "Ayat majmuk gabungan",
-        "Ayat tunggal",
-        "Ayat perintah"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Tetapi' ialah kata hubung gabungan yang menunjukkan pertentangan setara."
-    },
-    {
-      "unit": "sintaksis",
-      "skill": "sintaksis_s2",
-      "diff": "M",
-      "q": "Apabila loceng berbunyi, murid-murid terus keluar. Apakah jenis klausa bawahan ini?",
-      "options": [
-        "Keterangan syarat",
-        "Keterangan sebab",
-        "Keterangan masa",
-        "Keterangan cara"
+        "Bilakah pertandingan itu diadakan?",
+        "Siapakah pemenang pertandingan itu?",
+        "Di manakah pertandingan itu diadakan?",
+        "Mengapakah pertandingan itu dibatalkan?"
       ],
       "correctIndex": 2,
-      "explanation": "'Apabila' menandakan masa berlakunya perbuatan utama."
+      "explanation": "Di manakah menanyakan tempat pertandingan."
+    },
+    {
+      "unit": "sintaksis",
+      "skill": "sintaksis_s2",
+      "diff": "M",
+      "q": "Pilih ayat permintaan yang sesuai untuk meminjam buku.",
+      "options": [
+        "Buku itu milik saya.",
+        "Tolong pinjamkan saya buku itu.",
+        "Siapakah pemilik buku itu?",
+        "Wah, buku itu cantik!"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tolong menyatakan permintaan."
+    },
+    {
+      "unit": "sintaksis",
+      "skill": "sintaksis_s2",
+      "diff": "M",
+      "q": "Pilih ayat penyata yang gramatis.",
+      "options": [
+        "Di manakah taman itu?",
+        "Jangan pijak rumput itu.",
+        "Amboi, segarnya udara di sini!",
+        "Pokok itu tumbuh di taman."
+      ],
+      "correctIndex": 3,
+      "explanation": "Ayat itu menyatakan maklumat tentang pokok."
+    },
+    {
+      "unit": "sintaksis",
+      "skill": "sintaksis_s2",
+      "diff": "M",
+      "q": "Pilih ayat tanya yang menanyakan sebab.",
+      "options": [
+        "Mengapakah kamu pulang awal?",
+        "Siapakah yang pulang awal?",
+        "Bilakah kamu pulang?",
+        "Di manakah kamu tinggal?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mengapakah digunakan untuk menanyakan sebab."
     },
     {
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "H",
-      "q": "Murid yang rajin itu berjaya kerana dia belajar bersungguh-sungguh. Apakah jenis ayat majmuk ini?",
+      "q": "Pilih ayat tunggal yang menerangkan keadaan bilik.",
       "options": [
-        "Ayat majmuk gabungan",
-        "Ayat tunggal",
-        "Ayat majmuk pancangan relatif sahaja",
-        "Ayat majmuk campuran"
+        "Bilik itu bersih kerana kami membersihkannya.",
+        "Bilik itu bersih dan ruang tamu itu kemas.",
+        "Bilik itu sangat bersih.",
+        "Apabila ibu datang, bilik itu bersih."
       ],
-      "correctIndex": 3,
-      "explanation": "Ayat ini menggabungkan klausa relatif 'yang rajin itu' dengan klausa keterangan sebab 'kerana dia belajar bersungguh-sungguh'."
+      "correctIndex": 2,
+      "explanation": "Ayat itu mempunyai satu subjek dan satu predikat adjektif."
     },
     {
       "unit": "peribahasa",
@@ -844,141 +844,141 @@
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "L",
-      "q": "Baca baris puisi ini: 'Daun-daun melambai memanggil namaku.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca puisi: 'Kami menanam pokok bersama, supaya bumi kekal hijau.' Apakah tema yang sesuai?",
       "options": [
-        "Personifikasi",
-        "Simile",
-        "Hiperbola",
-        "Metafora"
+        "Kepentingan menjaga alam sekitar",
+        "Keseronokan membeli-belah",
+        "Pertandingan sukan",
+        "Perjalanan ke bandar"
       ],
       "correctIndex": 0,
-      "explanation": "Daun diberikan sifat manusia, iaitu melambai dan memanggil, jadi ini personifikasi."
+      "explanation": "Menanam pokok demi bumi yang hijau berkaitan penjagaan alam."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "L",
-      "q": "Baca baris puisi ini: 'Senyumannya seperti embun pagi yang sejuk.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca puisi: 'Pagi dan petang ayah bekerja, demi anak-anak yang disayangi.' Apakah nilai yang digambarkan?",
       "options": [
-        "Metafora",
-        "Simile",
-        "Personifikasi",
-        "Litotes"
+        "Kesombongan",
+        "Kasih sayang",
+        "Pembaziran",
+        "Kemalasan"
       ],
       "correctIndex": 1,
-      "explanation": "Kata 'seperti' menunjukkan perbandingan secara langsung, iaitu simile."
+      "explanation": "Ayah bekerja demi anak-anaknya kerana kasih sayang."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "M",
-      "q": "Baca baris puisi ini: 'Kata-katanya pedang yang melukai hati.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca petikan: 'Mira memulangkan dompet yang ditemuinya kepada pemilik.' Apakah pengajarannya?",
       "options": [
-        "Simile",
-        "Hiperbola",
-        "Metafora",
-        "Anafora"
+        "Simpan barang yang ditemui.",
+        "Abaikan pemilik barang.",
+        "Bersikap jujur dan pulangkan barang.",
+        "Harapkan hadiah setiap masa."
       ],
       "correctIndex": 2,
-      "explanation": "Kata-kata dibandingkan secara langsung dengan pedang tanpa kata perbandingan, jadi ini metafora."
+      "explanation": "Mira menunjukkan kejujuran dengan memulangkan dompet."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "M",
-      "q": "Baca baris puisi ini: 'Air matanya mengalir hingga menjadi sungai.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca puisi: 'Walau jatuh berkali-kali, aku bangun dan mencuba lagi.' Apakah nilai yang ditunjukkan?",
       "options": [
-        "Simile",
-        "Personifikasi",
-        "Epifora",
-        "Hiperbola"
+        "Keangkuhan",
+        "Kecuaian",
+        "Kemalasan",
+        "Kegigihan"
       ],
       "correctIndex": 3,
-      "explanation": "Gambaran air mata menjadi sungai ialah pernyataan yang dilebih-lebihkan, iaitu hiperbola."
+      "explanation": "Terus mencuba walaupun gagal menunjukkan kegigihan."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "L",
-      "q": "Baca baris puisi ini: 'Pergi, terus pergi, jangan kembali lagi.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca petikan: 'Amir membantu jirannya membawa barang ketika hujan.' Apakah sifat Amir?",
       "options": [
-        "Repetisi",
-        "Litotes",
-        "Simile",
-        "Metafora"
+        "Suka membantu",
+        "Sombong",
+        "Kedekut",
+        "Cuai"
       ],
       "correctIndex": 0,
-      "explanation": "Kata 'pergi' diulang beberapa kali untuk menegaskan maksud, iaitu repetisi."
+      "explanation": "Amir membantu jirannya membawa barang."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "M",
-      "q": "Baca baris puisi ini: 'Bayu berbisik, burung berkicau di dahan.' Apakah gaya bahasa bunyi yang paling menonjol?",
+      "q": "Baca puisi: 'Sungai bersih ikan berenang, sampah dibuang di tempatnya.' Apakah mesejnya?",
       "options": [
-        "Asonansi",
-        "Aliterasi",
-        "Anafora",
-        "Ironi"
+        "Membazirkan air",
+        "Menjaga kebersihan sungai",
+        "Menangkap semua ikan",
+        "Membuang sampah ke sungai"
       ],
       "correctIndex": 1,
-      "explanation": "Pengulangan bunyi konsonan 'b' pada 'bayu', 'berbisik', 'burung', 'berkicau' ialah aliterasi."
+      "explanation": "Membuang sampah di tempatnya membantu menjaga kebersihan sungai."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "H",
-      "q": "Baca baris puisi ini: 'Engkau sinar pagi, engkau embun, engkau cahaya.' Apakah gaya bahasa pengulangan dalam baris ini?",
+      "q": "Baca petikan: 'Walaupun kalah, Siti mengucapkan tahniah kepada pemenang.' Apakah nilai Siti?",
       "options": [
-        "Epifora",
-        "Simile",
-        "Anafora",
-        "Litotes"
+        "Iri hati",
+        "Pentingkan diri",
+        "Semangat kesukanan",
+        "Boros"
       ],
       "correctIndex": 2,
-      "explanation": "Kata 'engkau' diulang pada awal setiap rangkai kata, iaitu anafora."
+      "explanation": "Siti menerima kekalahan dan menghormati pemenang."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "H",
-      "q": "Baca dialog ini: 'Bagus sungguh kerja kamu, semua pinggan pecah!' Apakah gaya bahasa dalam dialog ini?",
+      "q": "Baca puisi: 'Buku dibuka setiap hari, ilmu bertambah sedikit demi sedikit.' Apakah tema yang sesuai?",
       "options": [
-        "Hiperbola",
-        "Personifikasi",
-        "Aliterasi",
-        "Ironi"
+        "Keindahan pantai",
+        "Perayaan keluarga",
+        "Kesihatan makanan",
+        "Kepentingan membaca"
       ],
       "correctIndex": 3,
-      "explanation": "Pujian diberikan untuk menyindir keadaan yang sebaliknya, iaitu ironi."
+      "explanation": "Puisi menekankan membaca untuk menambah ilmu."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "M",
-      "q": "Pemilik sebuah rumah besar merendah diri semasa menjemput tetamunya: 'Silalah datang ke pondok saya yang buruk ini.' Apakah gaya bahasa dalam ayat ini?",
+      "q": "Baca petikan: 'Farah mengakui kesilapannya dan meminta maaf.' Apakah pengajaran yang sesuai?",
       "options": [
-        "Litotes",
-        "Hiperbola",
-        "Metafora",
-        "Anafora"
+        "Akui kesilapan dan minta maaf",
+        "Salahkan orang lain",
+        "Sembunyikan kesalahan",
+        "Bercakap kasar"
       ],
       "correctIndex": 0,
-      "explanation": "Penutur merendahkan diri dengan menyebut pondoknya buruk, iaitu litotes."
+      "explanation": "Farah bertanggungjawab atas kesilapannya."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "H",
-      "q": "Baca baris puisi ini: 'Ia datang tanpa salam, pergi tanpa salam.' Apakah gaya bahasa pengulangan dalam baris ini?",
+      "q": "Baca puisi: 'Rakan membantu ketika susah, hati terasa lega dan tenang.' Apakah nilai yang digambarkan?",
       "options": [
-        "Anafora",
-        "Epifora",
-        "Repetisi kata tunggal",
-        "Aliterasi"
+        "Kedegilan",
+        "Persahabatan",
+        "Pembaziran",
+        "Persaingan"
       ],
       "correctIndex": 1,
-      "explanation": "Frasa 'tanpa salam' diulang pada akhir rangkai kata, iaitu epifora."
+      "explanation": "Bantuan ketika susah menunjukkan nilai persahabatan."
     },
     {
       "unit": "komsas",
@@ -1518,29 +1518,29 @@
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "M",
-      "q": "Saya percaya bahawa dia jujur. Apakah jenis klausa bawahan dalam ayat ini?",
+      "q": "Pilih ayat tunggal yang betul.",
       "options": [
-        "Pancangan komplemen",
-        "Pancangan relatif",
-        "Pancangan keterangan",
-        "Gabungan"
+        "Aina membaca buku kerana esok ujian.",
+        "Apabila hujan turun, kami pulang.",
+        "Walaupun letih, dia terus berlatih.",
+        "Aina membaca buku di perpustakaan."
       ],
-      "correctIndex": 0,
-      "explanation": "'Bahawa dia jujur' ialah klausa komplemen yang menjadi objek kata kerja 'percaya'."
+      "correctIndex": 3,
+      "explanation": "Ayat itu mempunyai satu subjek dan satu predikat."
     },
     {
       "unit": "sintaksis",
       "skill": "sintaksis_s2",
       "diff": "H",
-      "q": "Murid yang rajin itu berjaya kerana dia berdisiplin. Apakah jenis ayat majmuk ini?",
+      "q": "Pilih ayat tanya yang sesuai untuk mendapatkan maklumat tentang tempat.",
       "options": [
-        "Ayat majmuk gabungan",
-        "Ayat majmuk campuran",
-        "Ayat majmuk pancangan relatif sahaja",
-        "Ayat tunggal"
+        "Bilakah pertandingan itu bermula?",
+        "Di manakah pertandingan itu diadakan?",
+        "Mengapakah pertandingan itu ditangguhkan?",
+        "Siapakah pemenang pertandingan itu?"
       ],
       "correctIndex": 1,
-      "explanation": "Ayat ini mengandungi klausa relatif 'yang rajin itu' dan klausa keterangan sebab 'kerana dia berdisiplin'."
+      "explanation": "Kata tanya 'di mana' menanyakan tempat."
     },
     {
       "unit": "peribahasa",
@@ -1616,43 +1616,43 @@
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "L",
-      "q": "Baca baris puisi ini: 'Bulan tersenyum memandang bumi.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca puisi: 'Ibu berjaga sepanjang malam, menjaga anak yang demam.' Apakah nilai yang digambarkan?",
       "options": [
-        "Simile",
-        "Hiperbola",
-        "Metafora",
-        "Personifikasi"
+        "Keberanian",
+        "Kemewahan",
+        "Kesombongan",
+        "Kasih sayang"
       ],
       "correctIndex": 3,
-      "explanation": "Bulan diberi sifat manusia, iaitu tersenyum, jadi ini personifikasi."
+      "explanation": "Ibu menjaga anaknya yang sakit kerana kasih sayang."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "L",
-      "q": "Baca baris puisi ini: 'Wajahnya bersinar seperti lampu neon.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca puisi: 'Kami menanam pokok bersama, agar bumi kekal hijau.' Apakah tema yang paling sesuai?",
       "options": [
-        "Simile",
-        "Metafora",
-        "Personifikasi",
-        "Epifora"
+        "Menjaga alam sekitar",
+        "Mengumpul kekayaan",
+        "Persaingan dalam sukan",
+        "Perjalanan ke bandar"
       ],
       "correctIndex": 0,
-      "explanation": "Kata 'seperti' menunjukkan perbandingan langsung, iaitu simile."
+      "explanation": "Menanam pokok untuk menghijaukan bumi menunjukkan usaha menjaga alam sekitar."
     },
     {
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "M",
-      "q": "Baca baris puisi ini: 'Dia singa di medan perang.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca petikan: 'Lina memulangkan dompet yang dijumpainya kepada pemiliknya.' Apakah pengajaran yang sesuai?",
       "options": [
-        "Simile",
-        "Metafora",
-        "Litotes",
-        "Aliterasi"
+        "Kita perlu menyimpan barang yang dijumpai.",
+        "Kita hendaklah jujur dan memulangkan barang kepada pemiliknya.",
+        "Kita mesti mengabaikan orang lain.",
+        "Kita hendaklah mengejar hadiah."
       ],
       "correctIndex": 1,
-      "explanation": "Dia dibandingkan secara langsung dengan singa tanpa kata perbandingan, jadi ini metafora."
+      "explanation": "Tindakan Lina mengajar kita supaya jujur dan memulangkan barang kepada pemilik."
     },
     {
       "unit": "komsas",
@@ -1672,15 +1672,15 @@
       "unit": "komsas",
       "skill": "komsas_s1",
       "diff": "H",
-      "q": "Baca baris ini: 'Daun-daun menangis; angin seperti pemuzik.' Apakah gaya bahasa dalam baris ini?",
+      "q": "Baca puisi: 'Walau gagal sekali, aku mencuba lagi hingga berjaya.' Apakah pengajaran yang sesuai?",
       "options": [
-        "Metafora dan hiperbola",
-        "Simile dan litotes",
-        "Anafora dan epifora",
-        "Personifikasi dan simile"
+        "Kita harus cepat berputus asa.",
+        "Kita harus mengelakkan cabaran.",
+        "Kita harus menunggu bantuan sepanjang masa.",
+        "Kita hendaklah gigih mencuba walaupun menghadapi kegagalan."
       ],
       "correctIndex": 3,
-      "explanation": "'Daun-daun menangis' ialah personifikasi manakala 'angin seperti pemuzik' ialah simile."
+      "explanation": "Penyair terus mencuba selepas gagal, menunjukkan kegigihan."
     },
     {
       "unit": "pemahaman",
@@ -1733,7 +1733,7 @@
         "Bas sekolah rosak setiap hari",
         "Murid tidak mahu menaiki bas",
         "Jalan ke sekolah sangat lapang",
-        "Kesesakan jalan menyebabkan murid lewat dan terpaksa berjalan kaki"
+        "Bas lewat ketika jalan sesak dan murid perlu berjalan kaki"
       ],
       "correctIndex": 3,
       "explanation": "Kesesakan jalan menyebabkan bas lewat dan murid terpaksa berjalan kaki sebahagian perjalanan."

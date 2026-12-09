@@ -20,25 +20,25 @@
         },
         {
           "id": "grammar_tenses_s2",
-          "name": "Modals and conditional practice (extension)",
-          "tests": "Express obligation and possibility.",
+          "name": "Modals and quantifiers",
+          "tests": "Use modals of obligation and common quantifiers.",
           "commonMistakes": [
-            "Using will in an ordinary if-clause."
+            "Confusing obligation with lack of obligation."
           ]
         }
       ]
     },
     {
       "id": "reported_passive",
-      "name": "Speech and voice",
-      "textbookUnit": "Speech and voice",
+      "name": "Indirect questions and passive voice",
+      "textbookUnit": "Indirect questions and passive voice",
       "skills": [
         {
           "id": "reported_passive_s1",
-          "name": "Reported speech (extension)",
-          "tests": "Adjust pronouns and time references.",
+          "name": "Indirect questions",
+          "tests": "Use statement word order in indirect questions.",
           "commonMistakes": [
-            "Keeping question word order in indirect speech."
+            "Keeping direct question word order in an indirect question."
           ]
         },
         {
@@ -66,10 +66,10 @@
         },
         {
           "id": "vocab_phrasal_s2",
-          "name": "Phrasal verbs (extension)",
-          "tests": "Select particles that convey the intended meaning.",
+          "name": "Theme vocabulary in context",
+          "tests": "Use context to understand vocabulary about money, journeys, sport and health.",
           "commonMistakes": [
-            "Interpreting each word literally."
+            "Ignoring clues about the situation."
           ]
         }
       ]

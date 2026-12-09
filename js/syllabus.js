@@ -185,7 +185,7 @@
           dlp: false,
           chapters: [
             { id: "morfologi", title: "Morfologi & Kesalahan Kata", titleEn: "Morphology & Word Errors" },
-            { id: "sintaksis", title: "Sintaksis & Ayat Majmuk", titleEn: "Syntax & Compound Sentences" },
+            { id: "sintaksis", title: "Sintaksis: Struktur dan Jenis Ayat", titleEn: "Syntax: Sentence Structure and Types" },
             { id: "peribahasa", title: "Peribahasa & Ungkapan Menarik", titleEn: "Proverbs & Expressions" },
             { id: "komsas", title: "KOMSAS (Prosa, Puisi & Nilai Murni)", titleEn: "Literature (KOMSAS)" },
             { id: "pemahaman", title: "Pemahaman & Rumusan", titleEn: "Comprehension & Summary" }
@@ -198,9 +198,9 @@
           icon: "🔤",
           dlp: false,
           chapters: [
-            { id: "grammar_tenses", title: "Grammar: Tenses, Modals & Conditionals", titleEn: "Grammar: Tenses, Modals & Conditionals" },
-            { id: "reported_passive", title: "Reported Speech & Passive Voice", titleEn: "Reported Speech & Passive Voice" },
-            { id: "vocab_phrasal", title: "Vocabulary & Phrasal Verbs", titleEn: "Vocabulary & Phrasal Verbs" },
+            { id: "grammar_tenses", title: "Grammar: Tenses, Modals & Quantifiers", titleEn: "Grammar: Tenses, Modals & Quantifiers" },
+            { id: "reported_passive", title: "Indirect Questions & Passive Voice", titleEn: "Indirect Questions & Passive Voice" },
+            { id: "vocab_phrasal", title: "Vocabulary in Context", titleEn: "Vocabulary in Context" },
             { id: "error_editing", title: "Error Identification & Text Completion", titleEn: "Error Identification & Text Completion" },
             { id: "reading", title: "Reading Comprehension", titleEn: "Reading Comprehension" },
             { id: "writing", title: "Writing", titleEn: "Writing" }

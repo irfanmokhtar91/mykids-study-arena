@@ -38,6 +38,8 @@ const files = [
   "js/generators.js",
   "js/data/d6.js",
   "js/data/t2.js",
+  "js/data/pools/t2_bm.js",
+  "js/data/pools/t2_bi.js",
   "js/data/t4.js",
   "js/data/t4_extra.js",
   "js/data/ask_t2.js",
