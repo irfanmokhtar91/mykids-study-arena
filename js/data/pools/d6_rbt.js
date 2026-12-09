@@ -417,13 +417,13 @@
     "q": "Susunan manakah yang menunjukkan urutan langkah penghasilan projek elektromekanikal yang betul selepas bahan dipotong?",
     "options": [
       "Membuat kemasan -> Membina -> Mencantum -> Menguji kefungsian",
-      "Mencantum -> Membina -> Menguji kefungsian -> Membuat kemasan",
+      "Mencantum -> Memasang komponen mekanikal, elektrik dan elektronik -> Menguji kefungsian -> Membuat kemasan",
       "Menguji kefungsian -> Mencantum -> Membuat kemasan -> Membina",
       "Membina -> Membuat kemasan -> Menguji kefungsian -> Mencantum"
     ],
     "correctIndex": 1,
-    "explanation": "Selepas mengukur, menanda dan memotong, murid perlu mencantum, membina produk, menguji kefungsian dan akhirnya membuat kemasan.",
-    "ref": "DSKP RBT Tahun 6 (Semakan 2017), SK 5.2 / SP 5.2.5"
+    "explanation": "Selepas memotong bahan, murid mencantumkan bahagian dan memasang komponen mekanikal, elektrik dan elektronik. Kemudian, murid menguji kefungsian produk sebelum membuat kemasan.",
+    "ref": "DSKP RBT Tahun 6 (Semakan 2017), SK 5.2 / SP 5.2.5. Buku teks RBT Tahun 6, hlm. 12 (PDF 20)"
   },
   {
     "id": "d6_rbt_u1_s3_07",
@@ -830,7 +830,7 @@
     "unit": "u2",
     "skill": "u2_s3",
     "diff": "L",
-    "q": "Selepas atur cara berjaya disimulasikan di komputer, apakah langkah seterusnya yang perlu dilakukan mengikut SP 6.5.9?",
+    "q": "Atur cara telah disimulasikan dan perkakasan robot telah dipasang serta disambungkan. Apakah langkah seterusnya mengikut SP 6.5.9?",
     "options": [
       "Menjual produk robotik kepada rakan sekelas",
       "Memindahkan atur cara ke perkakasan robot dan menguji kefungsiannya",
@@ -839,7 +839,7 @@
     ],
     "correctIndex": 1,
     "explanation": "SP 6.5.9 menetapkan bahawa atur cara yang telah dihasilkan perlu dipindahkan pada perkakasan sebenar dan diuji kefungsiannya.",
-    "ref": "DSKP RBT Tahun 6 (Semakan 2017), SK 6.5 / SP 6.5.9"
+    "ref": "DSKP RBT Tahun 6 (Semakan 2017), SK 6.5 / SP 6.5.9. Buku teks RBT Tahun 6, hlm. 40-41, 44 (PDF 48-49, 52)"
   },
   {
     "id": "d6_rbt_u2_s3_03",
